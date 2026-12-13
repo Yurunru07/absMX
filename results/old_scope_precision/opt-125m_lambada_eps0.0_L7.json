@@ -1,0 +1,33 @@
+{
+  "model": "opt-125m",
+  "dataset": "lambada",
+  "epsilon": 0.0,
+  "stream_length": 7,
+  "scope": "ffn",
+  "mode": "prefill",
+  "context_length": 1024,
+  "samples": 8,
+  "dtype": "float32",
+  "seed": 7,
+  "attention_hardware_errors": false,
+  "text_file": "/data/absmx_inputs/lambada_old_scope.json",
+  "text_sha256": "bbf08129e412691ab8051aea4b5c8ce1ab758f6bd82c6487a962911e9d3870f6",
+  "baseline": {
+    "perplexity": 58.52572852708866,
+    "mean_nll": 4.069466461434288,
+    "prediction_tokens": 687,
+    "samples": 8,
+    "elapsed_s": 0.35483150463551283
+  },
+  "scheduled_mxint8": {
+    "perplexity": 63.080163173186975,
+    "mean_nll": 4.144406348857297,
+    "prediction_tokens": 687,
+    "samples": 8,
+    "elapsed_s": 28.009991514496505
+  },
+  "comparison": {
+    "absolute_perplexity_delta": 4.554434646098315,
+    "relative_perplexity_delta": 0.07781935843806354
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "model": "opt-125m",
+  "dataset": "wikitext2",
+  "epsilon": 0.0,
+  "stream_length": 7,
+  "scope": "ffn",
+  "mode": "prefill",
+  "context_length": 1024,
+  "samples": 8,
+  "dtype": "float32",
+  "seed": 7,
+  "attention_hardware_errors": false,
+  "text_file": "/data/coding/absMX_A100_IEEE_IoTJ_revision/traces/wikitext2_uniform_8x1024_texts.json",
+  "text_sha256": "c7869eaed72f3f85d2e6828675f4d0290e22ae6afe7b76772d83cf19c0c57ad2",
+  "baseline": {
+    "perplexity": 33.37816377443038,
+    "mean_nll": 3.507901906967163,
+    "prediction_tokens": 8184,
+    "samples": 8,
+    "elapsed_s": 0.464068447239697
+  },
+  "scheduled_mxint8": {
+    "perplexity": 35.06851421092005,
+    "mean_nll": 3.557303696870804,
+    "prediction_tokens": 8184,
+    "samples": 8,
+    "elapsed_s": 64.77854843251407
+  },
+  "comparison": {
+    "absolute_perplexity_delta": 1.6903504364896733,
+    "relative_perplexity_delta": 0.05064240345613569
+  }
+}

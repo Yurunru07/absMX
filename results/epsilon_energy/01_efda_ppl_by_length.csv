@@ -1,0 +1,2 @@
+﻿model,prompt_tokens,output_tokens,epsilon,samples,offsets,seed,vector_chunk,stream_length,dtype,error_scope,sc_split_mode,input_sha256,ppl,mean_nll,prediction_tokens,elapsed_s
+opt-125m,1024,128,0.0,4,"[0, 70656, 141312, 211968]",7,16,7,float32,ffn,merged_low_bits,aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc,20.695131195934223,3.029898464679718,512,45.02655205875635

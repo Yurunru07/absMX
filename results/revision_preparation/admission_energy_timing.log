@@ -1,0 +1,30 @@
+Admission counters checked against existing EFDA for QK/PV and grouped-query attention.
+opt-125m load + weight exponents 3.50s, offsets [0]
+opt-125m 128/512 1 sample(s): 6.09s, 0.32 GiB
+opt-125m 1024/512 1 sample(s): 20.67s, 0.55 GiB
+opt-350m load + weight exponents 2.46s, offsets [0]
+opt-350m 128/512 1 sample(s): 15.90s, 0.80 GiB
+opt-350m 1024/512 1 sample(s): 55.89s, 1.11 GiB
+opt-1.3b load + weight exponents 6.40s, offsets [0]
+opt-1.3b 128/512 1 sample(s): 48.64s, 2.94 GiB
+opt-1.3b 1024/512 1 sample(s): 152.09s, 3.56 GiB
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 18.44it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 27.33it/s]
+Traceback (most recent call last):
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision_preparation/benchmark_admission_energy.py", line 293, in <module>
+    main()
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision_preparation/benchmark_admission_energy.py", line 289, in main
+    benchmark(name, lengths, args.samples, args.destination)
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision_preparation/benchmark_admission_energy.py", line 222, in benchmark
+    weights = {key: block_exponents(module.weight) for key, module in model.named_modules()
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision_preparation/benchmark_admission_energy.py", line 222, in <dictcomp>
+    weights = {key: block_exponents(module.weight) for key, module in model.named_modules()
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision_preparation/benchmark_admission_energy.py", line 32, in block_exponents
+    data = data.float()
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.45 GiB. GPU 0 has a total capacity of 44.29 GiB of which 1.23 GiB is free. Process 34577 has 33.97 GiB memory in use. Including non-PyTorch memory, this process has 9.08 GiB memory in use. Of the allocated memory 8.76 GiB is allocated by PyTorch, and 127.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Admission counters checked against existing EFDA for QK/PV and grouped-query attention.
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 19.01it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 28.17it/s]
+qwen3-4b load + weight exponents 6.04s, offsets [0]
+qwen3-4b 128/512 1 sample(s): 136.29s, 8.22 GiB
+qwen3-4b 1024/512 1 sample(s): 375.95s, 8.80 GiB

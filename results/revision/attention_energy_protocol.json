@@ -1,0 +1,2077 @@
+{
+  "scope": "model_matmuls",
+  "epsilon": 0.015625,
+  "stream_length": 7,
+  "attention_hardware_errors": false,
+  "source_counts": [
+    {
+      "model": "opt-125m",
+      "prompt_tokens": 1024,
+      "output_tokens": 128,
+      "samples": 4,
+      "elapsed_s": 38.8712042234838,
+      "peak_gib": 0.42503976821899414,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 905969664,
+              "rejected": 3276743
+            },
+            "k_projection": {
+              "blocks": 905969664,
+              "rejected": 3879595
+            },
+            "v_projection": {
+              "blocks": 905969664,
+              "rejected": 709528
+            },
+            "qk": {
+              "blocks": 641728512,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 641728512,
+              "rejected": 381784328
+            },
+            "output_projection": {
+              "blocks": 905969664,
+              "rejected": 13257259
+            },
+            "fc1": {
+              "blocks": 3623878656,
+              "rejected": 1649929
+            },
+            "fc2": {
+              "blocks": 3623878656,
+              "rejected": 919032248
+            },
+            "lm_head": {
+              "blocks": 4826112,
+              "rejected": 0
+            }
+          },
+          "blocks": 12159919104,
+          "rejected": 1323589630,
+          "skip_fraction": 0.10884855554381162,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 112361472,
+              "rejected": 451527
+            },
+            "k_projection": {
+              "blocks": 112361472,
+              "rejected": 497292
+            },
+            "v_projection": {
+              "blocks": 112361472,
+              "rejected": 71959
+            },
+            "qk": {
+              "blocks": 159178752,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 161464320,
+              "rejected": 100288472
+            },
+            "output_projection": {
+              "blocks": 112361472,
+              "rejected": 1681748
+            },
+            "fc1": {
+              "blocks": 449445888,
+              "rejected": 107614
+            },
+            "fc2": {
+              "blocks": 449445888,
+              "rejected": 116732768
+            },
+            "lm_head": {
+              "blocks": 612916224,
+              "rejected": 18
+            }
+          },
+          "blocks": 2281896960,
+          "rejected": 219831398,
+          "skip_fraction": 0.096337127334619,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "opt-125m",
+      "prompt_tokens": 1024,
+      "output_tokens": 512,
+      "samples": 4,
+      "elapsed_s": 69.79123507812619,
+      "peak_gib": 0.5473942756652832,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 905969664,
+              "rejected": 3276743
+            },
+            "k_projection": {
+              "blocks": 905969664,
+              "rejected": 3879595
+            },
+            "v_projection": {
+              "blocks": 905969664,
+              "rejected": 709528
+            },
+            "qk": {
+              "blocks": 641728512,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 641728512,
+              "rejected": 381784328
+            },
+            "output_projection": {
+              "blocks": 905969664,
+              "rejected": 13257259
+            },
+            "fc1": {
+              "blocks": 3623878656,
+              "rejected": 1649929
+            },
+            "fc2": {
+              "blocks": 3623878656,
+              "rejected": 919032248
+            },
+            "lm_head": {
+              "blocks": 4826112,
+              "rejected": 0
+            }
+          },
+          "blocks": 12159919104,
+          "rejected": 1323589630,
+          "skip_fraction": 0.10884855554381162,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 452100096,
+              "rejected": 1806088
+            },
+            "k_projection": {
+              "blocks": 452100096,
+              "rejected": 2039922
+            },
+            "v_projection": {
+              "blocks": 452100096,
+              "rejected": 289755
+            },
+            "qk": {
+              "blocks": 753500160,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 762642432,
+              "rejected": 479692266
+            },
+            "output_projection": {
+              "blocks": 452100096,
+              "rejected": 6891066
+            },
+            "fc1": {
+              "blocks": 1808400384,
+              "rejected": 486909
+            },
+            "fc2": {
+              "blocks": 1808400384,
+              "rejected": 463859235
+            },
+            "lm_head": {
+              "blocks": 2466143232,
+              "rejected": 111
+            }
+          },
+          "blocks": 9407486976,
+          "rejected": 955065352,
+          "skip_fraction": 0.10152183621795322,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "opt-125m",
+      "prompt_tokens": 128,
+      "output_tokens": 512,
+      "samples": 4,
+      "elapsed_s": 25.692465432919562,
+      "peak_gib": 0.3175320625305176,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 113246208,
+              "rejected": 620894
+            },
+            "k_projection": {
+              "blocks": 113246208,
+              "rejected": 699680
+            },
+            "v_projection": {
+              "blocks": 113246208,
+              "rejected": 323546
+            },
+            "qk": {
+              "blocks": 14155776,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 14155776,
+              "rejected": 4894307
+            },
+            "output_projection": {
+              "blocks": 113246208,
+              "rejected": 1458568
+            },
+            "fc1": {
+              "blocks": 452984832,
+              "rejected": 497062
+            },
+            "fc2": {
+              "blocks": 452984832,
+              "rejected": 110991098
+            },
+            "lm_head": {
+              "blocks": 4826112,
+              "rejected": 0
+            }
+          },
+          "blocks": 1392092160,
+          "rejected": 119485155,
+          "skip_fraction": 0.08583135401035517,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 452100096,
+              "rejected": 1323965
+            },
+            "k_projection": {
+              "blocks": 452100096,
+              "rejected": 1669902
+            },
+            "v_projection": {
+              "blocks": 452100096,
+              "rejected": 171883
+            },
+            "qk": {
+              "blocks": 226050048,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 235192320,
+              "rejected": 124850032
+            },
+            "output_projection": {
+              "blocks": 452100096,
+              "rejected": 6447748
+            },
+            "fc1": {
+              "blocks": 1808400384,
+              "rejected": 777274
+            },
+            "fc2": {
+              "blocks": 1808400384,
+              "rejected": 458385084
+            },
+            "lm_head": {
+              "blocks": 2466143232,
+              "rejected": 1362
+            }
+          },
+          "blocks": 8352586752,
+          "rejected": 593627250,
+          "skip_fraction": 0.07107106667977532,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "opt-125m",
+      "prompt_tokens": 128,
+      "output_tokens": 1024,
+      "samples": 4,
+      "elapsed_s": 68.53150806948543,
+      "peak_gib": 0.42503976821899414,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 113246208,
+              "rejected": 620894
+            },
+            "k_projection": {
+              "blocks": 113246208,
+              "rejected": 699680
+            },
+            "v_projection": {
+              "blocks": 113246208,
+              "rejected": 323546
+            },
+            "qk": {
+              "blocks": 14155776,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 14155776,
+              "rejected": 4894307
+            },
+            "output_projection": {
+              "blocks": 113246208,
+              "rejected": 1458568
+            },
+            "fc1": {
+              "blocks": 452984832,
+              "rejected": 497062
+            },
+            "fc2": {
+              "blocks": 452984832,
+              "rejected": 110991098
+            },
+            "lm_head": {
+              "blocks": 4826112,
+              "rejected": 0
+            }
+          },
+          "blocks": 1392092160,
+          "rejected": 119485155,
+          "skip_fraction": 0.08583135401035517,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 905084928,
+              "rejected": 3107376
+            },
+            "k_projection": {
+              "blocks": 905084928,
+              "rejected": 3677207
+            },
+            "v_projection": {
+              "blocks": 905084928,
+              "rejected": 457941
+            },
+            "qk": {
+              "blocks": 754237440,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 772521984,
+              "rejected": 460398301
+            },
+            "output_projection": {
+              "blocks": 905084928,
+              "rejected": 13480439
+            },
+            "fc1": {
+              "blocks": 3620339712,
+              "rejected": 1260481
+            },
+            "fc2": {
+              "blocks": 3620339712,
+              "rejected": 924773918
+            },
+            "lm_head": {
+              "blocks": 4937112576,
+              "rejected": 2487
+            }
+          },
+          "blocks": 17324891136,
+          "rejected": 1407158150,
+          "skip_fraction": 0.08122176000725434,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "opt-350m",
+      "prompt_tokens": 1024,
+      "output_tokens": 128,
+      "samples": 4,
+      "elapsed_s": 150.56405081506819,
+      "peak_gib": 0.9424071311950684,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "project_in": {
+              "blocks": 67108864,
+              "rejected": 0
+            },
+            "q_projection": {
+              "blocks": 3221225472,
+              "rejected": 1851009
+            },
+            "k_projection": {
+              "blocks": 3221225472,
+              "rejected": 2177127
+            },
+            "v_projection": {
+              "blocks": 3221225472,
+              "rejected": 2259195
+            },
+            "qk": {
+              "blocks": 1711276032,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 1711276032,
+              "rejected": 883759544
+            },
+            "output_projection": {
+              "blocks": 3221225472,
+              "rejected": 21595083
+            },
+            "fc1": {
+              "blocks": 12884901888,
+              "rejected": 8173317
+            },
+            "fc2": {
+              "blocks": 12884901888,
+              "rejected": 1709027837
+            },
+            "project_out": {
+              "blocks": 67108864,
+              "rejected": 182
+            },
+            "lm_head": {
+              "blocks": 3217408,
+              "rejected": 0
+            }
+          },
+          "blocks": 42214692864,
+          "rejected": 2628843294,
+          "skip_fraction": 0.062273182999794716,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "project_in": {
+              "blocks": 8323072,
+              "rejected": 0
+            },
+            "q_projection": {
+              "blocks": 399507456,
+              "rejected": 76420
+            },
+            "k_projection": {
+              "blocks": 399507456,
+              "rejected": 105818
+            },
+            "v_projection": {
+              "blocks": 399507456,
+              "rejected": 112738
+            },
+            "qk": {
+              "blocks": 424476672,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 430571520,
+              "rejected": 242359502
+            },
+            "output_projection": {
+              "blocks": 399507456,
+              "rejected": 2763941
+            },
+            "fc1": {
+              "blocks": 1598029824,
+              "rejected": 398137
+            },
+            "fc2": {
+              "blocks": 1598029824,
+              "rejected": 215589173
+            },
+            "project_out": {
+              "blocks": 8323072,
+              "rejected": 0
+            },
+            "lm_head": {
+              "blocks": 408610816,
+              "rejected": 0
+            }
+          },
+          "blocks": 6074394624,
+          "rejected": 461405729,
+          "skip_fraction": 0.07595912968462419,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "opt-350m",
+      "prompt_tokens": 1024,
+      "output_tokens": 512,
+      "samples": 4,
+      "elapsed_s": 266.10824061743915,
+      "peak_gib": 1.1029200553894043,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "project_in": {
+              "blocks": 67108864,
+              "rejected": 0
+            },
+            "q_projection": {
+              "blocks": 3221225472,
+              "rejected": 1851009
+            },
+            "k_projection": {
+              "blocks": 3221225472,
+              "rejected": 2177127
+            },
+            "v_projection": {
+              "blocks": 3221225472,
+              "rejected": 2259195
+            },
+            "qk": {
+              "blocks": 1711276032,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 1711276032,
+              "rejected": 883759544
+            },
+            "output_projection": {
+              "blocks": 3221225472,
+              "rejected": 21595083
+            },
+            "fc1": {
+              "blocks": 12884901888,
+              "rejected": 8173317
+            },
+            "fc2": {
+              "blocks": 12884901888,
+              "rejected": 1709027837
+            },
+            "project_out": {
+              "blocks": 67108864,
+              "rejected": 182
+            },
+            "lm_head": {
+              "blocks": 3217408,
+              "rejected": 0
+            }
+          },
+          "blocks": 42214692864,
+          "rejected": 2628843294,
+          "skip_fraction": 0.062273182999794716,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "project_in": {
+              "blocks": 33488896,
+              "rejected": 0
+            },
+            "q_projection": {
+              "blocks": 1607467008,
+              "rejected": 383604
+            },
+            "k_projection": {
+              "blocks": 1607467008,
+              "rejected": 523600
+            },
+            "v_projection": {
+              "blocks": 1607467008,
+              "rejected": 573085
+            },
+            "qk": {
+              "blocks": 2009333760,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 2033713152,
+              "rejected": 1181058731
+            },
+            "output_projection": {
+              "blocks": 1607467008,
+              "rejected": 10264452
+            },
+            "fc1": {
+              "blocks": 6429868032,
+              "rejected": 1924321
+            },
+            "fc2": {
+              "blocks": 6429868032,
+              "rejected": 847434197
+            },
+            "project_out": {
+              "blocks": 33488896,
+              "rejected": 0
+            },
+            "lm_head": {
+              "blocks": 1644095488,
+              "rejected": 0
+            }
+          },
+          "blocks": 25043724288,
+          "rejected": 2042161990,
+          "skip_fraction": 0.08154386170824146,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "opt-350m",
+      "prompt_tokens": 128,
+      "output_tokens": 512,
+      "samples": 4,
+      "elapsed_s": 78.99160934053361,
+      "peak_gib": 0.7998538017272949,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "project_in": {
+              "blocks": 8388608,
+              "rejected": 0
+            },
+            "q_projection": {
+              "blocks": 402653184,
+              "rejected": 755775
+            },
+            "k_projection": {
+              "blocks": 402653184,
+              "rejected": 814483
+            },
+            "v_projection": {
+              "blocks": 402653184,
+              "rejected": 832084
+            },
+            "qk": {
+              "blocks": 37748736,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 37748736,
+              "rejected": 10617901
+            },
+            "output_projection": {
+              "blocks": 402653184,
+              "rejected": 2696352
+            },
+            "fc1": {
+              "blocks": 1610612736,
+              "rejected": 2813081
+            },
+            "fc2": {
+              "blocks": 1610612736,
+              "rejected": 194841344
+            },
+            "project_out": {
+              "blocks": 8388608,
+              "rejected": 182
+            },
+            "lm_head": {
+              "blocks": 3217408,
+              "rejected": 0
+            }
+          },
+          "blocks": 4927330304,
+          "rejected": 213371202,
+          "skip_fraction": 0.043303612470790835,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "project_in": {
+              "blocks": 33488896,
+              "rejected": 0
+            },
+            "q_projection": {
+              "blocks": 1607467008,
+              "rejected": 781260
+            },
+            "k_projection": {
+              "blocks": 1607467008,
+              "rejected": 949576
+            },
+            "v_projection": {
+              "blocks": 1607467008,
+              "rejected": 978121
+            },
+            "qk": {
+              "blocks": 602800128,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 627179520,
+              "rejected": 271730329
+            },
+            "output_projection": {
+              "blocks": 1607467008,
+              "rejected": 9998542
+            },
+            "fc1": {
+              "blocks": 6429868032,
+              "rejected": 3587772
+            },
+            "fc2": {
+              "blocks": 6429868032,
+              "rejected": 847635976
+            },
+            "project_out": {
+              "blocks": 33488896,
+              "rejected": 0
+            },
+            "lm_head": {
+              "blocks": 1644095488,
+              "rejected": 274
+            }
+          },
+          "blocks": 22230657024,
+          "rejected": 1135661850,
+          "skip_fraction": 0.05108539296764601,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "opt-350m",
+      "prompt_tokens": 128,
+      "output_tokens": 1024,
+      "samples": 4,
+      "elapsed_s": 185.81739732436836,
+      "peak_gib": 0.9424071311950684,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "project_in": {
+              "blocks": 8388608,
+              "rejected": 0
+            },
+            "q_projection": {
+              "blocks": 402653184,
+              "rejected": 755775
+            },
+            "k_projection": {
+              "blocks": 402653184,
+              "rejected": 814483
+            },
+            "v_projection": {
+              "blocks": 402653184,
+              "rejected": 832084
+            },
+            "qk": {
+              "blocks": 37748736,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 37748736,
+              "rejected": 10617901
+            },
+            "output_projection": {
+              "blocks": 402653184,
+              "rejected": 2696352
+            },
+            "fc1": {
+              "blocks": 1610612736,
+              "rejected": 2813081
+            },
+            "fc2": {
+              "blocks": 1610612736,
+              "rejected": 194841344
+            },
+            "project_out": {
+              "blocks": 8388608,
+              "rejected": 182
+            },
+            "lm_head": {
+              "blocks": 3217408,
+              "rejected": 0
+            }
+          },
+          "blocks": 4927330304,
+          "rejected": 213371202,
+          "skip_fraction": 0.043303612470790835,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "project_in": {
+              "blocks": 67043328,
+              "rejected": 0
+            },
+            "q_projection": {
+              "blocks": 3218079744,
+              "rejected": 1171654
+            },
+            "k_projection": {
+              "blocks": 3218079744,
+              "rejected": 1468462
+            },
+            "v_projection": {
+              "blocks": 3218079744,
+              "rejected": 1539849
+            },
+            "qk": {
+              "blocks": 2011299840,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 2060058624,
+              "rejected": 1070876700
+            },
+            "output_projection": {
+              "blocks": 3218079744,
+              "rejected": 21662672
+            },
+            "fc1": {
+              "blocks": 12872318976,
+              "rejected": 5758373
+            },
+            "fc2": {
+              "blocks": 12872318976,
+              "rejected": 1729775666
+            },
+            "project_out": {
+              "blocks": 67043328,
+              "rejected": 0
+            },
+            "lm_head": {
+              "blocks": 3291408384,
+              "rejected": 274
+            }
+          },
+          "blocks": 46113810432,
+          "rejected": 2832253650,
+          "skip_fraction": 0.06141877288966342,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "opt-1.3b",
+      "prompt_tokens": 1024,
+      "output_tokens": 128,
+      "samples": 4,
+      "elapsed_s": 513.3429756788537,
+      "peak_gib": 3.2357258796691895,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 12884901888,
+              "rejected": 195659320
+            },
+            "k_projection": {
+              "blocks": 12884901888,
+              "rejected": 211154996
+            },
+            "v_projection": {
+              "blocks": 12884901888,
+              "rejected": 155290690
+            },
+            "qk": {
+              "blocks": 3422552064,
+              "rejected": 170
+            },
+            "pv": {
+              "blocks": 3422552064,
+              "rejected": 1686069053
+            },
+            "output_projection": {
+              "blocks": 12884901888,
+              "rejected": 154410916
+            },
+            "fc1": {
+              "blocks": 51539607552,
+              "rejected": 556230333
+            },
+            "fc2": {
+              "blocks": 51539607552,
+              "rejected": 22259388286
+            },
+            "lm_head": {
+              "blocks": 12869632,
+              "rejected": 0
+            }
+          },
+          "blocks": 161476796416,
+          "rejected": 25218203764,
+          "skip_fraction": 0.15617230663303674,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 1598029824,
+              "rejected": 24290964
+            },
+            "k_projection": {
+              "blocks": 1598029824,
+              "rejected": 23276194
+            },
+            "v_projection": {
+              "blocks": 1598029824,
+              "rejected": 19914514
+            },
+            "qk": {
+              "blocks": 848953344,
+              "rejected": 168
+            },
+            "pv": {
+              "blocks": 861143040,
+              "rejected": 415379197
+            },
+            "output_projection": {
+              "blocks": 1598029824,
+              "rejected": 17739878
+            },
+            "fc1": {
+              "blocks": 6392119296,
+              "rejected": 72354317
+            },
+            "fc2": {
+              "blocks": 6392119296,
+              "rejected": 2800734189
+            },
+            "lm_head": {
+              "blocks": 1634443264,
+              "rejected": 7942
+            }
+          },
+          "blocks": 22520897536,
+          "rejected": 3373697363,
+          "skip_fraction": 0.14980297111192362,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "opt-1.3b",
+      "prompt_tokens": 1024,
+      "output_tokens": 512,
+      "samples": 4,
+      "elapsed_s": 781.6635065460578,
+      "peak_gib": 3.5577659606933594,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 12884901888,
+              "rejected": 195659320
+            },
+            "k_projection": {
+              "blocks": 12884901888,
+              "rejected": 211154996
+            },
+            "v_projection": {
+              "blocks": 12884901888,
+              "rejected": 155290690
+            },
+            "qk": {
+              "blocks": 3422552064,
+              "rejected": 170
+            },
+            "pv": {
+              "blocks": 3422552064,
+              "rejected": 1686069053
+            },
+            "output_projection": {
+              "blocks": 12884901888,
+              "rejected": 154410916
+            },
+            "fc1": {
+              "blocks": 51539607552,
+              "rejected": 556230333
+            },
+            "fc2": {
+              "blocks": 51539607552,
+              "rejected": 22259388286
+            },
+            "lm_head": {
+              "blocks": 12869632,
+              "rejected": 0
+            }
+          },
+          "blocks": 161476796416,
+          "rejected": 25218203764,
+          "skip_fraction": 0.15617230663303674,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 6429868032,
+              "rejected": 98073570
+            },
+            "k_projection": {
+              "blocks": 6429868032,
+              "rejected": 95209817
+            },
+            "v_projection": {
+              "blocks": 6429868032,
+              "rejected": 80234657
+            },
+            "qk": {
+              "blocks": 4018667520,
+              "rejected": 1065
+            },
+            "pv": {
+              "blocks": 4067426304,
+              "rejected": 1923750542
+            },
+            "output_projection": {
+              "blocks": 6429868032,
+              "rejected": 68827183
+            },
+            "fc1": {
+              "blocks": 25719472128,
+              "rejected": 291652117
+            },
+            "fc2": {
+              "blocks": 25719472128,
+              "rejected": 11118098744
+            },
+            "lm_head": {
+              "blocks": 6576381952,
+              "rejected": 9550
+            }
+          },
+          "blocks": 91820892160,
+          "rejected": 13675857245,
+          "skip_fraction": 0.1489405833823691,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "opt-1.3b",
+      "prompt_tokens": 128,
+      "output_tokens": 512,
+      "samples": 4,
+      "elapsed_s": 252.6954949107021,
+      "peak_gib": 2.9481253623962402,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 1610612736,
+              "rejected": 22638171
+            },
+            "k_projection": {
+              "blocks": 1610612736,
+              "rejected": 30870535
+            },
+            "v_projection": {
+              "blocks": 1610612736,
+              "rejected": 17570899
+            },
+            "qk": {
+              "blocks": 75497472,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 75497472,
+              "rejected": 26155120
+            },
+            "output_projection": {
+              "blocks": 1610612736,
+              "rejected": 15847131
+            },
+            "fc1": {
+              "blocks": 6442450944,
+              "rejected": 59136163
+            },
+            "fc2": {
+              "blocks": 6442450944,
+              "rejected": 2706345508
+            },
+            "lm_head": {
+              "blocks": 12869632,
+              "rejected": 2
+            }
+          },
+          "blocks": 19491217408,
+          "rejected": 2878563529,
+          "skip_fraction": 0.14768515833282525,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 6429868032,
+              "rejected": 98656443
+            },
+            "k_projection": {
+              "blocks": 6429868032,
+              "rejected": 108713329
+            },
+            "v_projection": {
+              "blocks": 6429868032,
+              "rejected": 77309969
+            },
+            "qk": {
+              "blocks": 1205600256,
+              "rejected": 19
+            },
+            "pv": {
+              "blocks": 1254359040,
+              "rejected": 549715420
+            },
+            "output_projection": {
+              "blocks": 6429868032,
+              "rejected": 80444005
+            },
+            "fc1": {
+              "blocks": 25719472128,
+              "rejected": 279149588
+            },
+            "fc2": {
+              "blocks": 25719472128,
+              "rejected": 11063710781
+            },
+            "lm_head": {
+              "blocks": 6576381952,
+              "rejected": 14588
+            }
+          },
+          "blocks": 86194757632,
+          "rejected": 12257714142,
+          "skip_fraction": 0.14220950877700822,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "opt-1.3b",
+      "prompt_tokens": 128,
+      "output_tokens": 1024,
+      "samples": 4,
+      "elapsed_s": 545.3354720277712,
+      "peak_gib": 3.2357258796691895,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 1610612736,
+              "rejected": 22638171
+            },
+            "k_projection": {
+              "blocks": 1610612736,
+              "rejected": 30870535
+            },
+            "v_projection": {
+              "blocks": 1610612736,
+              "rejected": 17570899
+            },
+            "qk": {
+              "blocks": 75497472,
+              "rejected": 0
+            },
+            "pv": {
+              "blocks": 75497472,
+              "rejected": 26155120
+            },
+            "output_projection": {
+              "blocks": 1610612736,
+              "rejected": 15847131
+            },
+            "fc1": {
+              "blocks": 6442450944,
+              "rejected": 59136163
+            },
+            "fc2": {
+              "blocks": 6442450944,
+              "rejected": 2706345508
+            },
+            "lm_head": {
+              "blocks": 12869632,
+              "rejected": 2
+            }
+          },
+          "blocks": 19491217408,
+          "rejected": 2878563529,
+          "skip_fraction": 0.14768515833282525,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 12872318976,
+              "rejected": 197312113
+            },
+            "k_projection": {
+              "blocks": 12872318976,
+              "rejected": 203560655
+            },
+            "v_projection": {
+              "blocks": 12872318976,
+              "rejected": 157634305
+            },
+            "qk": {
+              "blocks": 4022599680,
+              "rejected": 328
+            },
+            "pv": {
+              "blocks": 4120117248,
+              "rejected": 1984197706
+            },
+            "output_projection": {
+              "blocks": 12872318976,
+              "rejected": 156303663
+            },
+            "fc1": {
+              "blocks": 51489275904,
+              "rejected": 569448487
+            },
+            "fc2": {
+              "blocks": 51489275904,
+              "rejected": 22353776967
+            },
+            "lm_head": {
+              "blocks": 13165633536,
+              "rejected": 35612
+            }
+          },
+          "blocks": 175776178176,
+          "rejected": 25622269836,
+          "skip_fraction": 0.14576645198386953,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "prompt_tokens": 1024,
+      "output_tokens": 128,
+      "samples": 4,
+      "elapsed_s": 1364.4060053983703,
+      "peak_gib": 9.25933027267456,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 48318382080,
+              "rejected": 74456211
+            },
+            "k_projection": {
+              "blocks": 12079595520,
+              "rejected": 31435309
+            },
+            "v_projection": {
+              "blocks": 12079595520,
+              "rejected": 8627925
+            },
+            "qk": {
+              "blocks": 10267656192,
+              "rejected": 139968498
+            },
+            "pv": {
+              "blocks": 10267656192,
+              "rejected": 5497942215
+            },
+            "output_projection": {
+              "blocks": 48318382080,
+              "rejected": 357661916
+            },
+            "fc1": {
+              "blocks": 229512314880,
+              "rejected": 1521062401
+            },
+            "fc2": {
+              "blocks": 114756157440,
+              "rejected": 826638469
+            },
+            "lm_head": {
+              "blocks": 48619520,
+              "rejected": 401393
+            }
+          },
+          "blocks": 485648359424,
+          "rejected": 8458194337,
+          "skip_fraction": 0.017416293441270523,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 5992611840,
+              "rejected": 8290890
+            },
+            "k_projection": {
+              "blocks": 1498152960,
+              "rejected": 3648734
+            },
+            "v_projection": {
+              "blocks": 1498152960,
+              "rejected": 891514
+            },
+            "qk": {
+              "blocks": 2546860032,
+              "rejected": 33259994
+            },
+            "pv": {
+              "blocks": 2583429120,
+              "rejected": 1360530847
+            },
+            "output_projection": {
+              "blocks": 5992611840,
+              "rejected": 45079943
+            },
+            "fc1": {
+              "blocks": 28464906240,
+              "rejected": 177145907
+            },
+            "fc2": {
+              "blocks": 14232453120,
+              "rejected": 101264779
+            },
+            "lm_head": {
+              "blocks": 6174679040,
+              "rejected": 33106585
+            }
+          },
+          "blocks": 68983857152,
+          "rejected": 1763219193,
+          "skip_fraction": 0.025559881192420107,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "prompt_tokens": 1024,
+      "output_tokens": 512,
+      "samples": 4,
+      "elapsed_s": 1962.5526648834348,
+      "peak_gib": 9.585124492645264,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 48318382080,
+              "rejected": 74456211
+            },
+            "k_projection": {
+              "blocks": 12079595520,
+              "rejected": 31435309
+            },
+            "v_projection": {
+              "blocks": 12079595520,
+              "rejected": 8627925
+            },
+            "qk": {
+              "blocks": 10267656192,
+              "rejected": 139968498
+            },
+            "pv": {
+              "blocks": 10267656192,
+              "rejected": 5497942215
+            },
+            "output_projection": {
+              "blocks": 48318382080,
+              "rejected": 357661916
+            },
+            "fc1": {
+              "blocks": 229512314880,
+              "rejected": 1521062401
+            },
+            "fc2": {
+              "blocks": 114756157440,
+              "rejected": 826638469
+            },
+            "lm_head": {
+              "blocks": 48619520,
+              "rejected": 401393
+            }
+          },
+          "blocks": 485648359424,
+          "rejected": 8458194337,
+          "skip_fraction": 0.017416293441270523,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 24112005120,
+              "rejected": 32511594
+            },
+            "k_projection": {
+              "blocks": 6028001280,
+              "rejected": 14264444
+            },
+            "v_projection": {
+              "blocks": 6028001280,
+              "rejected": 3593460
+            },
+            "qk": {
+              "blocks": 12056002560,
+              "rejected": 154794642
+            },
+            "pv": {
+              "blocks": 12202278912,
+              "rejected": 6517233499
+            },
+            "output_projection": {
+              "blocks": 24112005120,
+              "rejected": 181244188
+            },
+            "fc1": {
+              "blocks": 114532024320,
+              "rejected": 722034975
+            },
+            "fc2": {
+              "blocks": 57266012160,
+              "rejected": 411015114
+            },
+            "lm_head": {
+              "blocks": 24844574720,
+              "rejected": 131646424
+            }
+          },
+          "blocks": 281180905472,
+          "rejected": 8168338340,
+          "skip_fraction": 0.02905011749033365,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "prompt_tokens": 128,
+      "output_tokens": 512,
+      "samples": 4,
+      "elapsed_s": 727.6550188707188,
+      "peak_gib": 9.00092363357544,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 6039797760,
+              "rejected": 13967505
+            },
+            "k_projection": {
+              "blocks": 1509949440,
+              "rejected": 5270197
+            },
+            "v_projection": {
+              "blocks": 1509949440,
+              "rejected": 2021764
+            },
+            "qk": {
+              "blocks": 226492416,
+              "rejected": 3605089
+            },
+            "pv": {
+              "blocks": 226492416,
+              "rejected": 76598677
+            },
+            "output_projection": {
+              "blocks": 6039797760,
+              "rejected": 43331303
+            },
+            "fc1": {
+              "blocks": 28689039360,
+              "rejected": 217057776
+            },
+            "fc2": {
+              "blocks": 14344519680,
+              "rejected": 111088865
+            },
+            "lm_head": {
+              "blocks": 48619520,
+              "rejected": 279921
+            }
+          },
+          "blocks": 58634657792,
+          "rejected": 473221097,
+          "skip_fraction": 0.0080706721045205,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 24112005120,
+              "rejected": 34837681
+            },
+            "k_projection": {
+              "blocks": 6028001280,
+              "rejected": 14991636
+            },
+            "v_projection": {
+              "blocks": 6028001280,
+              "rejected": 3827553
+            },
+            "qk": {
+              "blocks": 3616800768,
+              "rejected": 50892010
+            },
+            "pv": {
+              "blocks": 3763077120,
+              "rejected": 1830154649
+            },
+            "output_projection": {
+              "blocks": 24112005120,
+              "rejected": 178206269
+            },
+            "fc1": {
+              "blocks": 114532024320,
+              "rejected": 746192917
+            },
+            "fc2": {
+              "blocks": 57266012160,
+              "rejected": 412292486
+            },
+            "lm_head": {
+              "blocks": 24844574720,
+              "rejected": 116683294
+            }
+          },
+          "blocks": 264302501888,
+          "rejected": 3388078495,
+          "skip_fraction": 0.012818942199933172,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "prompt_tokens": 128,
+      "output_tokens": 1024,
+      "samples": 4,
+      "elapsed_s": 1598.8481511073187,
+      "peak_gib": 9.25933027267456,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 6039797760,
+              "rejected": 13967505
+            },
+            "k_projection": {
+              "blocks": 1509949440,
+              "rejected": 5270197
+            },
+            "v_projection": {
+              "blocks": 1509949440,
+              "rejected": 2021764
+            },
+            "qk": {
+              "blocks": 226492416,
+              "rejected": 3605089
+            },
+            "pv": {
+              "blocks": 226492416,
+              "rejected": 76598677
+            },
+            "output_projection": {
+              "blocks": 6039797760,
+              "rejected": 43331303
+            },
+            "fc1": {
+              "blocks": 28689039360,
+              "rejected": 217057776
+            },
+            "fc2": {
+              "blocks": 14344519680,
+              "rejected": 111088865
+            },
+            "lm_head": {
+              "blocks": 48619520,
+              "rejected": 279921
+            }
+          },
+          "blocks": 58634657792,
+          "rejected": 473221097,
+          "skip_fraction": 0.0080706721045205,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 48271196160,
+              "rejected": 68779596
+            },
+            "k_projection": {
+              "blocks": 12067799040,
+              "rejected": 29813846
+            },
+            "v_projection": {
+              "blocks": 12067799040,
+              "rejected": 7497675
+            },
+            "qk": {
+              "blocks": 12067799040,
+              "rejected": 163449698
+            },
+            "pv": {
+              "blocks": 12360351744,
+              "rejected": 6487879611
+            },
+            "output_projection": {
+              "blocks": 48271196160,
+              "rejected": 359410556
+            },
+            "fc1": {
+              "blocks": 229288181760,
+              "rejected": 1481150532
+            },
+            "fc2": {
+              "blocks": 114644090880,
+              "rejected": 816814383
+            },
+            "lm_head": {
+              "blocks": 49737768960,
+              "rejected": 250381974
+            }
+          },
+          "blocks": 538776182784,
+          "rejected": 9665177871,
+          "skip_fraction": 0.01793913350263082,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "prompt_tokens": 1024,
+      "output_tokens": 128,
+      "samples": 4,
+      "elapsed_s": 2208.5058704223484,
+      "peak_gib": 18.382988452911377,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 77309411328,
+              "rejected": 274256797
+            },
+            "k_projection": {
+              "blocks": 19327352832,
+              "rejected": 78124515
+            },
+            "v_projection": {
+              "blocks": 19327352832,
+              "rejected": 76049943
+            },
+            "qk": {
+              "blocks": 10267656192,
+              "rejected": 118113942
+            },
+            "pv": {
+              "blocks": 10267656192,
+              "rejected": 5366580638
+            },
+            "output_projection": {
+              "blocks": 77309411328,
+              "rejected": 563219662
+            },
+            "fc1": {
+              "blocks": 463856467968,
+              "rejected": 8104421163
+            },
+            "fc2": {
+              "blocks": 231928233984,
+              "rejected": 1395221648
+            },
+            "lm_head": {
+              "blocks": 77791232,
+              "rejected": 1141482
+            }
+          },
+          "blocks": 909671333888,
+          "rejected": 15977129790,
+          "skip_fraction": 0.01756362896664294,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 9588178944,
+              "rejected": 32576102
+            },
+            "k_projection": {
+              "blocks": 2397044736,
+              "rejected": 9367328
+            },
+            "v_projection": {
+              "blocks": 2397044736,
+              "rejected": 9110450
+            },
+            "qk": {
+              "blocks": 2546860032,
+              "rejected": 28364080
+            },
+            "pv": {
+              "blocks": 2583429120,
+              "rejected": 1305271048
+            },
+            "output_projection": {
+              "blocks": 9588178944,
+              "rejected": 70046875
+            },
+            "fc1": {
+              "blocks": 57529073664,
+              "rejected": 965735744
+            },
+            "fc2": {
+              "blocks": 28764536832,
+              "rejected": 168608309
+            },
+            "lm_head": {
+              "blocks": 9879486464,
+              "rejected": 121952846
+            }
+          },
+          "blocks": 125273833472,
+          "rejected": 2711032782,
+          "skip_fraction": 0.02164085433376591,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "prompt_tokens": 1024,
+      "output_tokens": 512,
+      "samples": 4,
+      "elapsed_s": 2276.60358148627,
+      "peak_gib": 18.7143874168396,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 77309411328,
+              "rejected": 274256797
+            },
+            "k_projection": {
+              "blocks": 19327352832,
+              "rejected": 78124515
+            },
+            "v_projection": {
+              "blocks": 19327352832,
+              "rejected": 76049943
+            },
+            "qk": {
+              "blocks": 10267656192,
+              "rejected": 118113942
+            },
+            "pv": {
+              "blocks": 10267656192,
+              "rejected": 5366580638
+            },
+            "output_projection": {
+              "blocks": 77309411328,
+              "rejected": 563219662
+            },
+            "fc1": {
+              "blocks": 463856467968,
+              "rejected": 8104421163
+            },
+            "fc2": {
+              "blocks": 231928233984,
+              "rejected": 1395221648
+            },
+            "lm_head": {
+              "blocks": 77791232,
+              "rejected": 1141482
+            }
+          },
+          "blocks": 909671333888,
+          "rejected": 15977129790,
+          "skip_fraction": 0.01756362896664294,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 38579208192,
+              "rejected": 128681454
+            },
+            "k_projection": {
+              "blocks": 9644802048,
+              "rejected": 37008599
+            },
+            "v_projection": {
+              "blocks": 9644802048,
+              "rejected": 35874349
+            },
+            "qk": {
+              "blocks": 12056002560,
+              "rejected": 131130637
+            },
+            "pv": {
+              "blocks": 12202278912,
+              "rejected": 6232709498
+            },
+            "output_projection": {
+              "blocks": 38579208192,
+              "rejected": 284683781
+            },
+            "fc1": {
+              "blocks": 231475249152,
+              "rejected": 3940604229
+            },
+            "fc2": {
+              "blocks": 115737624576,
+              "rejected": 692337848
+            },
+            "lm_head": {
+              "blocks": 39751319552,
+              "rejected": 482833988
+            }
+          },
+          "blocks": 507670495232,
+          "rejected": 11965864383,
+          "skip_fraction": 0.02357013948098703,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "prompt_tokens": 128,
+      "output_tokens": 512,
+      "samples": 4,
+      "elapsed_s": 633.0271832700819,
+      "peak_gib": 16.519005298614502,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 9663676416,
+              "rejected": 42467391
+            },
+            "k_projection": {
+              "blocks": 2415919104,
+              "rejected": 11752581
+            },
+            "v_projection": {
+              "blocks": 2415919104,
+              "rejected": 11591436
+            },
+            "qk": {
+              "blocks": 226492416,
+              "rejected": 3279597
+            },
+            "pv": {
+              "blocks": 226492416,
+              "rejected": 75554806
+            },
+            "output_projection": {
+              "blocks": 9663676416,
+              "rejected": 70244110
+            },
+            "fc1": {
+              "blocks": 57982058496,
+              "rejected": 1066072521
+            },
+            "fc2": {
+              "blocks": 28991029248,
+              "rejected": 192745090
+            },
+            "lm_head": {
+              "blocks": 77791232,
+              "rejected": 1382657
+            }
+          },
+          "blocks": 111663054848,
+          "rejected": 1475090189,
+          "skip_fraction": 0.013210190165475491,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 38579208192,
+              "rejected": 128605008
+            },
+            "k_projection": {
+              "blocks": 9644802048,
+              "rejected": 36862115
+            },
+            "v_projection": {
+              "blocks": 9644802048,
+              "rejected": 35684301
+            },
+            "qk": {
+              "blocks": 3616800768,
+              "rejected": 42747362
+            },
+            "pv": {
+              "blocks": 3763077120,
+              "rejected": 1789417979
+            },
+            "output_projection": {
+              "blocks": 38579208192,
+              "rejected": 280596069
+            },
+            "fc1": {
+              "blocks": 231475249152,
+              "rejected": 4021797713
+            },
+            "fc2": {
+              "blocks": 115737624576,
+              "rejected": 692018486
+            },
+            "lm_head": {
+              "blocks": 39751319552,
+              "rejected": 461971622
+            }
+          },
+          "blocks": 490792091648,
+          "rejected": 7489700655,
+          "skip_fraction": 0.015260434677850663,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "prompt_tokens": 128,
+      "output_tokens": 1024,
+      "samples": 4,
+      "elapsed_s": 1229.3136274283752,
+      "peak_gib": 16.61583375930786,
+      "scheduler": {
+        "prefill": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 9663676416,
+              "rejected": 42467391
+            },
+            "k_projection": {
+              "blocks": 2415919104,
+              "rejected": 11752581
+            },
+            "v_projection": {
+              "blocks": 2415919104,
+              "rejected": 11591436
+            },
+            "qk": {
+              "blocks": 226492416,
+              "rejected": 3279597
+            },
+            "pv": {
+              "blocks": 226492416,
+              "rejected": 75554806
+            },
+            "output_projection": {
+              "blocks": 9663676416,
+              "rejected": 70244110
+            },
+            "fc1": {
+              "blocks": 57982058496,
+              "rejected": 1066072521
+            },
+            "fc2": {
+              "blocks": 28991029248,
+              "rejected": 192745090
+            },
+            "lm_head": {
+              "blocks": 77791232,
+              "rejected": 1382657
+            }
+          },
+          "blocks": 111663054848,
+          "rejected": 1475090189,
+          "skip_fraction": 0.013210190165475491,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        },
+        "decode": {
+          "by_kind": {
+            "q_projection": {
+              "blocks": 77233913856,
+              "rejected": 264365508
+            },
+            "k_projection": {
+              "blocks": 19308478464,
+              "rejected": 75739262
+            },
+            "v_projection": {
+              "blocks": 19308478464,
+              "rejected": 73568957
+            },
+            "qk": {
+              "blocks": 12067799040,
+              "rejected": 137893866
+            },
+            "pv": {
+              "blocks": 12360351744,
+              "rejected": 6301914072
+            },
+            "output_projection": {
+              "blocks": 77233913856,
+              "rejected": 563022427
+            },
+            "fc1": {
+              "blocks": 463403483136,
+              "rejected": 8004084386
+            },
+            "fc2": {
+              "blocks": 231701741568,
+              "rejected": 1371084867
+            },
+            "lm_head": {
+              "blocks": 79580430336,
+              "rejected": 946666765
+            }
+          },
+          "blocks": 992198590464,
+          "rejected": 17738340110,
+          "skip_fraction": 0.017877812244930416,
+          "max_budget_used": 0.015625,
+          "budget_respected": true
+        }
+      }
+    }
+  ],
+  "outputs": {
+    "04_energy_efficiency": "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision/04_energy_efficiency.csv",
+    "05_incremental": "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision/05_incremental.csv",
+    "06_energy_breakdown": "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision/06_energy_breakdown.csv"
+  }
+}

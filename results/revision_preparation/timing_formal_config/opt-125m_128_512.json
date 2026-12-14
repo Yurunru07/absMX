@@ -1,0 +1,280 @@
+{
+  "model": "opt-125m",
+  "gpu": "Quadro RTX 8000",
+  "prompt_tokens": 128,
+  "output_tokens": 512,
+  "samples": 1,
+  "dtype": "bfloat16",
+  "epsilon": 0.015625,
+  "sc_stream_length": 7,
+  "vector_chunk": 8,
+  "offsets": [
+    0
+  ],
+  "seed": 7,
+  "attention_hardware_errors": false,
+  "protocol": {
+    "config_sha256": "5adc5bb1f5b2be6ce413f8560d9c7724731787c79333aeb11dbbd7ed0eef89c4",
+    "text_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+    "source_sha256": {
+      "__init__.py": "c63b74331fe8a98e8cab15639d3d60b94323e77c1fa34b2b1e47ea895edc692f",
+      "accuracy.py": "3782e3189205c77e2ceb8ea8004c79a3e3dc16bf45a9822989c182c1c222a6af",
+      "attention.py": "02d6e2b49cb450f375e91cc83821f4b15e1c1af7d9eaf12b26d53ede2dce2a55",
+      "cim_attention_numeric.py": "c9775e407e557b9dedcfe12c38c87bab1f73ebd6bfb3b6c0e8852b1b3e7ba3d2",
+      "cli.py": "fbfbb6c2702b28a35b2362aba99c462c344593bafc9132fe2a92a2df72f5bc2e",
+      "cnn_accuracy.py": "20077c5ec3297439560b76c8906e52d7bb91b9d3b7f9f53519f045bd2b413b03",
+      "config.py": "ab9fea1d7593c80a65ab6ecedefbf9837f6fb3f7b0d2f0c260545d5d584d92d7",
+      "datapaths.py": "4ad3f894e6198881b3a31d38661635c35b56d5c60f7020ce0e75403d41c6a802",
+      "downstream.py": "7bdc9c71b50ab14e7546f8d04960b46bccdfc778634b2f164f067fa01389a624",
+      "error_ablation.py": "50a4506b32ea6c50ecf226f0bce595483e10d29ee24503e71f4cd33a548a8afc",
+      "hardware.py": "384517020688af64fa00173e0f6708faf6afe7225ce8206bb0b5809191d2ea6c",
+      "numeric.py": "4ea60e3db27e07c2366c8653de95d807d5e4e3b22e1b7448bb197b6f09698e06",
+      "reporting.py": "ce77268f7458026d8968c184618b27a7fd9299e5df9c63c41787a424e4e72b49",
+      "scheduler.py": "e4165e0a86f0ac765c07f87f2ee0ec09a77fd8d4cb9bb8632cf184859df0ea01",
+      "sensitivity.py": "fb0871e0972ea34e05b3966b9d88635a13aa2e7849a2bc72d7bc8badc78807e8",
+      "workloads.py": "3318b7023cd9b739e8527bf32f315c71b6cab66fd8193cd05829755f9830381e"
+    },
+    "gpu": "Quadro RTX 8000",
+    "torch": "2.7.1+cu126",
+    "model_root": "/data/models"
+  },
+  "quality": {
+    "prefill": {
+      "prediction_tokens": 1,
+      "mean_nll": 0.46583569049835205,
+      "perplexity": 1.593345176087213
+    },
+    "decode": {
+      "prediction_tokens": 511,
+      "mean_nll": 3.2574217303808624,
+      "perplexity": 25.982460919762122
+    },
+    "continuation": {
+      "prediction_tokens": 512,
+      "mean_nll": 3.251969413896717,
+      "perplexity": 25.841181818968067
+    },
+    "elapsed_s": 403.5136853531003
+  },
+  "peak_allocated_bytes": 1015170048,
+  "peak_reserved_bytes": 1098907648,
+  "total_elapsed_s": 407.3957410873845,
+  "scheduler": {
+    "prefill": {
+      "blocks": 348023040,
+      "rejected": 29358507,
+      "skip_fraction": 0.08435794078461012,
+      "max_budget_used": 0.015625,
+      "budget_respected": true,
+      "by_kind": {
+        "q_projection": {
+          "blocks": 28311552,
+          "rejected": 124922
+        },
+        "k_projection": {
+          "blocks": 28311552,
+          "rejected": 145932
+        },
+        "v_projection": {
+          "blocks": 28311552,
+          "rejected": 51182
+        },
+        "qk": {
+          "blocks": 3538944,
+          "rejected": 0
+        },
+        "pv": {
+          "blocks": 3538944,
+          "rejected": 1183991
+        },
+        "output_projection": {
+          "blocks": 28311552,
+          "rejected": 126757
+        },
+        "fc1": {
+          "blocks": 113246208,
+          "rejected": 120686
+        },
+        "fc2": {
+          "blocks": 113246208,
+          "rejected": 27605037
+        },
+        "lm_head": {
+          "blocks": 1206528,
+          "rejected": 0
+        }
+      }
+    },
+    "decode": {
+      "blocks": 2088146688,
+      "rejected": 142645258,
+      "skip_fraction": 0.06831189533749843,
+      "max_budget_used": 0.015625,
+      "budget_respected": true,
+      "by_kind": {
+        "q_projection": {
+          "blocks": 113025024,
+          "rejected": 325910
+        },
+        "k_projection": {
+          "blocks": 113025024,
+          "rejected": 416099
+        },
+        "v_projection": {
+          "blocks": 113025024,
+          "rejected": 49804
+        },
+        "qk": {
+          "blocks": 56512512,
+          "rejected": 0
+        },
+        "pv": {
+          "blocks": 58798080,
+          "rejected": 26183692
+        },
+        "output_projection": {
+          "blocks": 113025024,
+          "rejected": 472828
+        },
+        "fc1": {
+          "blocks": 452100096,
+          "rejected": 230195
+        },
+        "fc2": {
+          "blocks": 452100096,
+          "rejected": 114935671
+        },
+        "lm_head": {
+          "blocks": 616535808,
+          "rejected": 31059
+        }
+      }
+    }
+  },
+  "analytic": {
+    "model": "opt-125m",
+    "mode": "both",
+    "scope": "model_matmuls",
+    "fixed_adc": {
+      "bits": 6,
+      "conversion_clocks": 10,
+      "adaptive": false
+    },
+    "useful_macs": 77809975296.0,
+    "useful_ops": 155619950592.0,
+    "tile_invocations": 20649408.0,
+    "macro_invocations": 165195264.0,
+    "active_macro_invocations": 153863071.2789725,
+    "skipped_macro_invocations": 11332192.72102938,
+    "mapped_macs": 84579975168.0,
+    "adc_conversions": 4923618280.92712,
+    "mx_controller_invocations": 1293340.0,
+    "baseline_chip_bits": 563831432704.0,
+    "chip_sram_bits": 527574803117.0,
+    "baseline_tile_bits": 597337431552.0,
+    "tile_reg_bits": 561080801965.0,
+    "hbm_bits": 518059087021.0,
+    "adc_skip_refund_fj": 253841116951.0547,
+    "macro_energy_fj": 5932721519848.954,
+    "hybrid_adder_energy_fj": 41042974263.66582,
+    "tile_other_energy_fj": 41042974263.66582,
+    "mx_controller_energy_fj": 204360653400.0,
+    "chip_sram_energy_fj": 79136220467550.0,
+    "tile_reg_energy_fj": 0.0,
+    "numeric_weight_update_energy_fj": 5468022123549.979,
+    "numeric_input_update_energy_fj": 96999009466.59775,
+    "hbm_energy_fj": 0.0,
+    "total_energy_fj": 90879366748078.47,
+    "uncalibrated_core_energy_fj": 90675006094678.47,
+    "calibrated_core_energy_fj": 90675006094678.47,
+    "dynamic_energy_fj": 90879366748078.47,
+    "leakage_energy_fj": 0.0,
+    "total_energy_j": 0.09087936674807848,
+    "chip_leakage_power_w": 0.0,
+    "estimated_latency_s": 0.05233755532421457,
+    "average_power_w": 1.7364083244834343,
+    "effective_tops_per_w": 1.7123793459453256,
+    "effective_tops": 2.9733897509729625,
+    "chip_traffic_reduction_fraction": 0.06430402330200347,
+    "tile_traffic_reduction_fraction": 0.06069706613362258,
+    "mode_distribution_by_macro_invocation": [
+      {
+        "precision_bits": 0,
+        "digit_bits": 4,
+        "macro_invocations": 11332192.72102938,
+        "fraction": 0.06859877484762142
+      },
+      {
+        "precision_bits": 8,
+        "digit_bits": 4,
+        "macro_invocations": 153863071.2789725,
+        "fraction": 0.93140122515239
+      }
+    ],
+    "phase_summaries": [
+      {
+        "phase": "prefill",
+        "useful_ops": 22124838912,
+        "energy_fj": 1275733039729.9893,
+        "energy_j": 0.0012757330397299893,
+        "total_energy_j": 0.0012757330397299893,
+        "latency_s": 0.0039047821718749993,
+        "ffn_latency_s": 0.0023292971835937497,
+        "ffn_energy_j": 0.0007512794128727778,
+        "cim_attention_macs": 3776053248,
+        "cim_attention_mapped_macs": 4378853376,
+        "cim_attention_latency_s": 0.00156132498828125,
+        "cim_attention_dynamic_energy_j": 0.00047026291161321156,
+        "effective_tops_per_w": 17.342843857585404,
+        "skip_fraction": 0.08594938170232619,
+        "macro_energy_fj": 809382462933.3333,
+        "hybrid_adder_energy_fj": 5555173560.520834,
+        "mx_controller_energy_fj": 28125463980.0,
+        "chip_sram_energy_fj": 411544650000.0,
+        "tile_reg_energy_fj": 0.0,
+        "numeric_weight_update_energy_fj": 9416985078.159668,
+        "numeric_input_update_energy_fj": 11708304177.975586,
+        "hbm_energy_fj": 0.0,
+        "chip_sram_bits": 2743631000,
+        "tile_reg_bits": 7542670608,
+        "external_transfer_bits": 1381619672,
+        "leakage_energy_fj": 0.0,
+        "paper_anchor_tops_per_w": null
+      },
+      {
+        "phase": "decode",
+        "useful_ops": 133495111680,
+        "energy_fj": 89603633708348.48,
+        "energy_j": 0.08960363370834849,
+        "total_energy_j": 0.08960363370834849,
+        "latency_s": 0.04843277315233967,
+        "ffn_latency_s": 0.0185180800078125,
+        "ffn_energy_j": 0.03558266411677266,
+        "cim_attention_macs": 18084003840,
+        "cim_attention_mapped_macs": 24251203584,
+        "cim_attention_latency_s": 0.016348007657775904,
+        "cim_attention_dynamic_energy_j": 0.02633081783431149,
+        "effective_tops_per_w": 1.4898403798501543,
+        "skip_fraction": 0.06582294933391429,
+        "macro_energy_fj": 5123339056915.643,
+        "hybrid_adder_energy_fj": 35487800703.14497,
+        "mx_controller_energy_fj": 176235189420.0,
+        "chip_sram_energy_fj": 78724675817550.0,
+        "tile_reg_energy_fj": 0.0,
+        "numeric_weight_update_energy_fj": 5458605138471.818,
+        "numeric_input_update_energy_fj": 85290705288.62216,
+        "hbm_energy_fj": 0.0,
+        "chip_sram_bits": 524831172117,
+        "tile_reg_bits": 553538131357,
+        "external_transfer_bits": 516677467349,
+        "leakage_energy_fj": 0.0,
+        "paper_anchor_tops_per_w": null
+      }
+    ],
+    "hardware_sc_stream_length": 7,
+    "adc_conversion_clocks": 10,
+    "sc_energy_source": "configured length-7 hardware parameters"
+  },
+  "timing_source": "results/revision_preparation/timing_optimized/opt-125m_128_512.json",
+  "formal_config_sha256": "b940010e0c9e17ed391bd7f79c8955a2c2f94ef4f6db871e507313789975bbd8"
+}

@@ -1,0 +1,28 @@
+meta:
+  name: illustrative_admission_sensitivity_only
+  description: >-
+    Non-measured admission distribution for simulator plumbing and sensitivity
+    analysis. Do not use its output as a paper result; replace fractions with
+    a generated trace.
+
+workload:
+  model: opt-350m
+  mode: both
+  scope: ffn
+  batch_size: 1
+  seq_len: 512
+  generated_tokens: 1
+
+policy:
+  default_modes:
+    - {precision_bits: 8, digit_bits: 4, fraction: 1.0}
+  overrides:
+    fc1:
+      - {precision_bits: 0, digit_bits: 4, fraction: 0.05}
+      - {precision_bits: 8, digit_bits: 4, fraction: 0.95}
+    fc2:
+      - {precision_bits: 0, digit_bits: 4, fraction: 0.10}
+      - {precision_bits: 8, digit_bits: 4, fraction: 0.90}
+
+accuracy:
+  policy_mode: importance_rules

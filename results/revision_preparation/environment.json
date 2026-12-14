@@ -1,0 +1,32 @@
+{
+  "python": "3.10.16",
+  "python_executable": "/data/miniconda/envs/torch/bin/python",
+  "torch": "2.7.1+cu126",
+  "cuda_build": "12.6",
+  "transformers": "4.51.3",
+  "safetensors": "0.5.3",
+  "pyyaml": "6.0.2",
+  "numpy": "1.26.4",
+  "tokenizers": "0.21.4",
+  "huggingface_hub": "0.30.2",
+  "pyarrow": "20.0.0",
+  "gpu": "Quadro RTX 8000",
+  "gpu_compute_capability": [
+    7,
+    5
+  ],
+  "gpu_total_memory_bytes": 47559868416,
+  "gpu_native_bf16": false,
+  "gpu_bf16_with_emulation": true,
+  "gpu_driver": "595.104.02",
+  "source_sha256": {
+    "scripts/current/run_revision.py": "171618be137b478074c1b03bd6ecb078f9aed717978590c6058c17d0439fe25c",
+    "scripts/current/validate_revision.py": "9cc5e6cb217bed0216f8a213c844f9d2fc4aca9b28e019f848e0a0b461a6ee73",
+    "simulator/absmx_simulator/downstream.py": "7bdc9c71b50ab14e7546f8d04960b46bccdfc778634b2f164f067fa01389a624",
+    "configs/review_candidates/revision_llm.yaml": "f16d493309462096281c9b8c5a91a482a4267e47c487521598cbe8e8199427fb",
+    "simulator/absmx_simulator/accuracy.py": "3782e3189205c77e2ceb8ea8004c79a3e3dc16bf45a9822989c182c1c222a6af",
+    "simulator/absmx_simulator/numeric.py": "4ea60e3db27e07c2366c8653de95d807d5e4e3b22e1b7448bb197b6f09698e06",
+    "simulator/absmx_simulator/sensitivity.py": "fb0871e0972ea34e05b3966b9d88635a13aa2e7849a2bc72d7bc8badc78807e8",
+    "configs/review_candidates/revision_formal.yaml": "b940010e0c9e17ed391bd7f79c8955a2c2f94ef4f6db871e507313789975bbd8"
+  }
+}

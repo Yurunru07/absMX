@@ -1,0 +1,25 @@
+meta:
+  name: resnet18_imagenette_fixed_adc
+  description: >-
+    Stratified Imagenette validation experiment for full-MXINT8 ResNet-18
+    under the same paper-SNDR fixed 6-bit ADC model used by the OPT sweep.
+
+fixed_adc_model:
+  input_mapping: full_scale
+  transfer_model: paper_sndr_surrogate
+  paper_sndr_db: 37.0
+  paper_enob_bits: 5.85
+  nonideality_model: none
+
+cnn:
+  model: resnet18
+  weights_path: ../cnn_assets/resnet18-f37072fd.pth
+  data_dir: ../cnn_assets/imagenette2-160/val
+  max_images: 20
+  batch_size: 2
+  num_workers: 0
+  device: auto
+  dtype: float32
+  seed: 7
+  include_format_only: true
+  max_partial_elements: 8000000

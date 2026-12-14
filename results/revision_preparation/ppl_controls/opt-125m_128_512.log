@@ -1,0 +1,14 @@
+Running BF16 reference
+BF16 {'prediction_tokens': 512, 'mean_nll': 2.868225524886128, 'perplexity': 17.60574950092764}
+Running Ideal MXINT8 reference
+Ideal MXINT8 1/512 positions
+Ideal MXINT8 128/512 positions
+Ideal MXINT8 256/512 positions
+Ideal MXINT8 384/512 positions
+Ideal MXINT8 512/512 positions
+Ideal MXINT8 {'prediction_tokens': 512, 'mean_nll': 2.8709564282406745, 'perplexity': 17.653894811472426}
+bf16 17.60574950092764 5.647120592184365
+ideal_mxint8 17.653894811472426 213.97205280233175
+combined 25.841181818968067 403.5136853531003
+Combined vs bf16: +46.7769%
+Combined vs ideal_mxint8: +46.3767%

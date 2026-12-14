@@ -1,0 +1,24 @@
+{
+  "calibration_note": {
+    "path": "/data/coding/硬件能耗标定核对.md",
+    "sha256": "61ad202b2ff2c2791d20d67a18226a8a9472af4a63ff7c3b4bb60b773917134e"
+  },
+  "submitted_pdf": {
+    "path": "/data/coding/absMX Exponent-First Data Admission and analog-binary-stochastic Hybrid CIM for IoT edge Inference.1030 (1).pdf",
+    "sha256": "8a4251586ffc38e174b9e040fc324fc059ba990c9c155dc336fb2e1b1843b56f"
+  },
+  "stream_3_15_31": "Recomputed component estimates from supplied L=7 baseline and workbook formulas.",
+  "efac": "Recomputed 82.4 pJ / 16 bank refund. Other supplied values and 12 clocks/digit copied with their stated assumptions.",
+  "external_memory": "User confirmed the submitted on-chip boundary. PDF pages 8 and 11 exclude LPDDR6 energy. External transfer bits are retained and energy.hbm_pj_per_bit is 0.",
+  "hybrid": {
+    "macro_baseline_fj": 27097.98,
+    "adc_skip_saving_fj_per_block": 1195.81,
+    "hybrid_adder_fj_per_tile_invocation": 2134.0,
+    "macro_clocks_per_digit": 12,
+    "provenance": "Fig. 19 中间档遵循用户确认的 a-MX + EFAC + 混合数据流，保留 C-2C，末档加入 MBS。按《硬件能耗标定核对》以 ADC 与加法器工作簿 Sheet1 T177/T173/T180 与第 206 行的 HSS + SC-ADC + HSAA 组合作为估算代理，无独立 Fig. 19 工作簿或成对门控波形。单 bank 节能按 ADC 总能耗/16，宏周期采用 L=7 时序 12 cycles/digit，复用 EFAC 准入轨迹。"
+  },
+  "formal_config": {
+    "path": "configs/review_candidates/revision_formal.yaml",
+    "sha256": "b940010e0c9e17ed391bd7f79c8955a2c2f94ef4f6db871e507313789975bbd8"
+  }
+}

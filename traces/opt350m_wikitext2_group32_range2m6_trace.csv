@@ -1,0 +1,5 @@
+phase,workload_pattern,precision_bits,digit_bits,fraction,provenance
+*,fc1,0,4,0.000798284231,"OPT-350M WikiText-2 test, 8x1024 tokens, FP32, 32 MX blocks per controller group, skip when shift>6; logical per-output-channel block fraction"
+*,fc1,8,4,0.999201715769,derived complement of logical skip fraction
+*,fc2,0,4,0.127060263845,"OPT-350M WikiText-2 test, 8x1024 tokens, FP32, 32 MX blocks per controller group, skip when shift>6; logical per-output-channel block fraction"
+*,fc2,8,4,0.872939736155,derived complement of logical skip fraction

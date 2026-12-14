@@ -1,0 +1,11 @@
+﻿model,dataset,bf16_ppl,all_errors_ppl,delta_percent_vs_bf16_reported
+opt-125m,wikitext2,33.38,35.38,5.99
+opt-125m,lambada,24.37,25.16,3.27
+opt-350m,wikitext2,26.78,27.28,1.87
+opt-350m,lambada,21.38,23.41,9.51
+opt-1.3b,wikitext2,17.57,17.72,0.86
+opt-1.3b,lambada,17.95,18.10,0.83
+qwen3-4b,wikitext2,15.79,16.87,6.84
+qwen3-4b,lambada,40.75,43.82,7.53
+qwen3-8b,wikitext2,11.15,12.06,8.16
+qwen3-8b,lambada,30.02,33.01,9.96

@@ -1,0 +1,434 @@
+/data/coding/absMX_A100_IEEE_IoTJ_revision/results/epsilon_energy/01_efda_energy.csv: 120 rows, 0 missing model/length pairs
+[start] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.0.json
+[sample] opt-125m 1024/128 epsilon=0.0 1/4
+[sample] opt-125m 1024/128 epsilon=0.0 2/4
+[sample] opt-125m 1024/128 epsilon=0.0 3/4
+[sample] opt-125m 1024/128 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.0.json PPL=20.695131 elapsed=45.0s
+[start] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.00390625.json
+[sample] opt-125m 1024/128 epsilon=0.00390625 1/4
+[sample] opt-125m 1024/128 epsilon=0.00390625 2/4
+[sample] opt-125m 1024/128 epsilon=0.00390625 3/4
+[sample] opt-125m 1024/128 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.00390625.json PPL=20.552479 elapsed=56.8s
+[start] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.0078125.json
+[sample] opt-125m 1024/128 epsilon=0.0078125 1/4
+[sample] opt-125m 1024/128 epsilon=0.0078125 2/4
+[sample] opt-125m 1024/128 epsilon=0.0078125 3/4
+[sample] opt-125m 1024/128 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.0078125.json PPL=20.611032 elapsed=57.3s
+[start] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.015625.json
+[sample] opt-125m 1024/128 epsilon=0.015625 1/4
+[sample] opt-125m 1024/128 epsilon=0.015625 2/4
+[sample] opt-125m 1024/128 epsilon=0.015625 3/4
+[sample] opt-125m 1024/128 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.015625.json PPL=20.513062 elapsed=57.5s
+[start] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.03125.json
+[sample] opt-125m 1024/128 epsilon=0.03125 1/4
+[sample] opt-125m 1024/128 epsilon=0.03125 2/4
+[sample] opt-125m 1024/128 epsilon=0.03125 3/4
+[sample] opt-125m 1024/128 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.03125.json PPL=20.580150 elapsed=58.4s
+[start] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.0625.json
+[sample] opt-125m 1024/128 epsilon=0.0625 1/4
+[sample] opt-125m 1024/128 epsilon=0.0625 2/4
+[sample] opt-125m 1024/128 epsilon=0.0625 3/4
+[sample] opt-125m 1024/128 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_128_eps0.0625.json PPL=20.673925 elapsed=57.1s
+[start] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.0.json
+[sample] opt-125m 1024/512 epsilon=0.0 1/4
+[sample] opt-125m 1024/512 epsilon=0.0 2/4
+[sample] opt-125m 1024/512 epsilon=0.0 3/4
+[sample] opt-125m 1024/512 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.0.json PPL=24.550919 elapsed=60.2s
+[start] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.00390625.json
+[sample] opt-125m 1024/512 epsilon=0.00390625 1/4
+[sample] opt-125m 1024/512 epsilon=0.00390625 2/4
+[sample] opt-125m 1024/512 epsilon=0.00390625 3/4
+[sample] opt-125m 1024/512 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.00390625.json PPL=24.565721 elapsed=75.9s
+[start] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.0078125.json
+[sample] opt-125m 1024/512 epsilon=0.0078125 1/4
+[sample] opt-125m 1024/512 epsilon=0.0078125 2/4
+[sample] opt-125m 1024/512 epsilon=0.0078125 3/4
+[sample] opt-125m 1024/512 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.0078125.json PPL=24.557973 elapsed=76.6s
+[start] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.015625.json
+[sample] opt-125m 1024/512 epsilon=0.015625 1/4
+[sample] opt-125m 1024/512 epsilon=0.015625 2/4
+[sample] opt-125m 1024/512 epsilon=0.015625 3/4
+[sample] opt-125m 1024/512 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.015625.json PPL=24.631470 elapsed=76.8s
+[start] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.03125.json
+[sample] opt-125m 1024/512 epsilon=0.03125 1/4
+[sample] opt-125m 1024/512 epsilon=0.03125 2/4
+[sample] opt-125m 1024/512 epsilon=0.03125 3/4
+[sample] opt-125m 1024/512 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.03125.json PPL=24.838511 elapsed=77.0s
+[start] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.0625.json
+[sample] opt-125m 1024/512 epsilon=0.0625 1/4
+[sample] opt-125m 1024/512 epsilon=0.0625 2/4
+[sample] opt-125m 1024/512 epsilon=0.0625 3/4
+[sample] opt-125m 1024/512 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_1024_512_eps0.0625.json PPL=25.473347 elapsed=76.3s
+[start] results/epsilon_energy/ppl/opt-125m_128_512_eps0.0.json
+[sample] opt-125m 128/512 epsilon=0.0 1/4
+[sample] opt-125m 128/512 epsilon=0.0 2/4
+[sample] opt-125m 128/512 epsilon=0.0 3/4
+[sample] opt-125m 128/512 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_512_eps0.0.json PPL=22.511243 elapsed=24.8s
+[start] results/epsilon_energy/ppl/opt-125m_128_512_eps0.00390625.json
+[sample] opt-125m 128/512 epsilon=0.00390625 1/4
+[sample] opt-125m 128/512 epsilon=0.00390625 2/4
+[sample] opt-125m 128/512 epsilon=0.00390625 3/4
+[sample] opt-125m 128/512 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_512_eps0.00390625.json PPL=22.450000 elapsed=31.5s
+[start] results/epsilon_energy/ppl/opt-125m_128_512_eps0.0078125.json
+[sample] opt-125m 128/512 epsilon=0.0078125 1/4
+[sample] opt-125m 128/512 epsilon=0.0078125 2/4
+[sample] opt-125m 128/512 epsilon=0.0078125 3/4
+[sample] opt-125m 128/512 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_512_eps0.0078125.json PPL=22.462663 elapsed=31.8s
+[start] results/epsilon_energy/ppl/opt-125m_128_512_eps0.015625.json
+[sample] opt-125m 128/512 epsilon=0.015625 1/4
+[sample] opt-125m 128/512 epsilon=0.015625 2/4
+[sample] opt-125m 128/512 epsilon=0.015625 3/4
+[sample] opt-125m 128/512 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_512_eps0.015625.json PPL=22.622010 elapsed=32.0s
+[start] results/epsilon_energy/ppl/opt-125m_128_512_eps0.03125.json
+[sample] opt-125m 128/512 epsilon=0.03125 1/4
+[sample] opt-125m 128/512 epsilon=0.03125 2/4
+[sample] opt-125m 128/512 epsilon=0.03125 3/4
+[sample] opt-125m 128/512 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_512_eps0.03125.json PPL=22.778172 elapsed=31.9s
+[start] results/epsilon_energy/ppl/opt-125m_128_512_eps0.0625.json
+[sample] opt-125m 128/512 epsilon=0.0625 1/4
+[sample] opt-125m 128/512 epsilon=0.0625 2/4
+[sample] opt-125m 128/512 epsilon=0.0625 3/4
+[sample] opt-125m 128/512 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_512_eps0.0625.json PPL=23.657004 elapsed=31.9s
+[start] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.0.json
+[sample] opt-125m 128/1024 epsilon=0.0 1/4
+[sample] opt-125m 128/1024 epsilon=0.0 2/4
+[sample] opt-125m 128/1024 epsilon=0.0 3/4
+[sample] opt-125m 128/1024 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.0.json PPL=20.171183 elapsed=44.6s
+[start] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.00390625.json
+[sample] opt-125m 128/1024 epsilon=0.00390625 1/4
+[sample] opt-125m 128/1024 epsilon=0.00390625 2/4
+[sample] opt-125m 128/1024 epsilon=0.00390625 3/4
+[sample] opt-125m 128/1024 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.00390625.json PPL=20.126377 elapsed=57.1s
+[start] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.0078125.json
+[sample] opt-125m 128/1024 epsilon=0.0078125 1/4
+[sample] opt-125m 128/1024 epsilon=0.0078125 2/4
+[sample] opt-125m 128/1024 epsilon=0.0078125 3/4
+[sample] opt-125m 128/1024 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.0078125.json PPL=20.109206 elapsed=57.2s
+[start] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.015625.json
+[sample] opt-125m 128/1024 epsilon=0.015625 1/4
+[sample] opt-125m 128/1024 epsilon=0.015625 2/4
+[sample] opt-125m 128/1024 epsilon=0.015625 3/4
+[sample] opt-125m 128/1024 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.015625.json PPL=20.083726 elapsed=58.0s
+[start] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.03125.json
+[sample] opt-125m 128/1024 epsilon=0.03125 1/4
+[sample] opt-125m 128/1024 epsilon=0.03125 2/4
+[sample] opt-125m 128/1024 epsilon=0.03125 3/4
+[sample] opt-125m 128/1024 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.03125.json PPL=20.220017 elapsed=57.3s
+[start] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.0625.json
+[sample] opt-125m 128/1024 epsilon=0.0625 1/4
+[sample] opt-125m 128/1024 epsilon=0.0625 2/4
+[sample] opt-125m 128/1024 epsilon=0.0625 3/4
+[sample] opt-125m 128/1024 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-125m_128_1024_eps0.0625.json PPL=20.679989 elapsed=57.8s
+[start] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.0.json
+[sample] opt-350m 1024/128 epsilon=0.0 1/4
+[sample] opt-350m 1024/128 epsilon=0.0 2/4
+[sample] opt-350m 1024/128 epsilon=0.0 3/4
+[sample] opt-350m 1024/128 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.0.json PPL=16.061524 elapsed=148.8s
+[start] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.00390625.json
+[sample] opt-350m 1024/128 epsilon=0.00390625 1/4
+[sample] opt-350m 1024/128 epsilon=0.00390625 2/4
+[sample] opt-350m 1024/128 epsilon=0.00390625 3/4
+[sample] opt-350m 1024/128 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.00390625.json PPL=15.846140 elapsed=189.8s
+[start] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.0078125.json
+[sample] opt-350m 1024/128 epsilon=0.0078125 1/4
+[sample] opt-350m 1024/128 epsilon=0.0078125 2/4
+[sample] opt-350m 1024/128 epsilon=0.0078125 3/4
+[sample] opt-350m 1024/128 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.0078125.json PPL=15.999640 elapsed=190.5s
+[start] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.015625.json
+[sample] opt-350m 1024/128 epsilon=0.015625 1/4
+[sample] opt-350m 1024/128 epsilon=0.015625 2/4
+[sample] opt-350m 1024/128 epsilon=0.015625 3/4
+[sample] opt-350m 1024/128 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.015625.json PPL=16.001428 elapsed=192.2s
+[start] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.03125.json
+[sample] opt-350m 1024/128 epsilon=0.03125 1/4
+[sample] opt-350m 1024/128 epsilon=0.03125 2/4
+[sample] opt-350m 1024/128 epsilon=0.03125 3/4
+[sample] opt-350m 1024/128 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.03125.json PPL=16.070622 elapsed=193.3s
+[start] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.0625.json
+[sample] opt-350m 1024/128 epsilon=0.0625 1/4
+[sample] opt-350m 1024/128 epsilon=0.0625 2/4
+[sample] opt-350m 1024/128 epsilon=0.0625 3/4
+[sample] opt-350m 1024/128 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_128_eps0.0625.json PPL=16.497916 elapsed=192.8s
+[start] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.0.json
+[sample] opt-350m 1024/512 epsilon=0.0 1/4
+[sample] opt-350m 1024/512 epsilon=0.0 2/4
+[sample] opt-350m 1024/512 epsilon=0.0 3/4
+[sample] opt-350m 1024/512 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.0.json PPL=18.945110 elapsed=198.7s
+[start] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.00390625.json
+[sample] opt-350m 1024/512 epsilon=0.00390625 1/4
+[sample] opt-350m 1024/512 epsilon=0.00390625 2/4
+[sample] opt-350m 1024/512 epsilon=0.00390625 3/4
+[sample] opt-350m 1024/512 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.00390625.json PPL=18.982905 elapsed=253.2s
+[start] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.0078125.json
+[sample] opt-350m 1024/512 epsilon=0.0078125 1/4
+[sample] opt-350m 1024/512 epsilon=0.0078125 2/4
+[sample] opt-350m 1024/512 epsilon=0.0078125 3/4
+[sample] opt-350m 1024/512 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.0078125.json PPL=18.966826 elapsed=254.2s
+[start] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.015625.json
+[sample] opt-350m 1024/512 epsilon=0.015625 1/4
+[sample] opt-350m 1024/512 epsilon=0.015625 2/4
+[sample] opt-350m 1024/512 epsilon=0.015625 3/4
+[sample] opt-350m 1024/512 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.015625.json PPL=18.969682 elapsed=256.1s
+[start] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.03125.json
+[sample] opt-350m 1024/512 epsilon=0.03125 1/4
+[sample] opt-350m 1024/512 epsilon=0.03125 2/4
+[sample] opt-350m 1024/512 epsilon=0.03125 3/4
+[sample] opt-350m 1024/512 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.03125.json PPL=19.059388 elapsed=258.1s
+[start] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.0625.json
+[sample] opt-350m 1024/512 epsilon=0.0625 1/4
+[sample] opt-350m 1024/512 epsilon=0.0625 2/4
+[sample] opt-350m 1024/512 epsilon=0.0625 3/4
+[sample] opt-350m 1024/512 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_1024_512_eps0.0625.json PPL=19.269871 elapsed=256.6s
+[start] results/epsilon_energy/ppl/opt-350m_128_512_eps0.0.json
+[sample] opt-350m 128/512 epsilon=0.0 1/4
+[sample] opt-350m 128/512 epsilon=0.0 2/4
+[sample] opt-350m 128/512 epsilon=0.0 3/4
+[sample] opt-350m 128/512 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_512_eps0.0.json PPL=18.080400 elapsed=83.1s
+[start] results/epsilon_energy/ppl/opt-350m_128_512_eps0.00390625.json
+[sample] opt-350m 128/512 epsilon=0.00390625 1/4
+[sample] opt-350m 128/512 epsilon=0.00390625 2/4
+[sample] opt-350m 128/512 epsilon=0.00390625 3/4
+[sample] opt-350m 128/512 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_512_eps0.00390625.json PPL=18.156244 elapsed=105.5s
+[start] results/epsilon_energy/ppl/opt-350m_128_512_eps0.0078125.json
+[sample] opt-350m 128/512 epsilon=0.0078125 1/4
+[sample] opt-350m 128/512 epsilon=0.0078125 2/4
+[sample] opt-350m 128/512 epsilon=0.0078125 3/4
+[sample] opt-350m 128/512 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_512_eps0.0078125.json PPL=18.088732 elapsed=106.0s
+[start] results/epsilon_energy/ppl/opt-350m_128_512_eps0.015625.json
+[sample] opt-350m 128/512 epsilon=0.015625 1/4
+[sample] opt-350m 128/512 epsilon=0.015625 2/4
+[sample] opt-350m 128/512 epsilon=0.015625 3/4
+[sample] opt-350m 128/512 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_512_eps0.015625.json PPL=18.171756 elapsed=106.6s
+[start] results/epsilon_energy/ppl/opt-350m_128_512_eps0.03125.json
+[sample] opt-350m 128/512 epsilon=0.03125 1/4
+[sample] opt-350m 128/512 epsilon=0.03125 2/4
+[sample] opt-350m 128/512 epsilon=0.03125 3/4
+[sample] opt-350m 128/512 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_512_eps0.03125.json PPL=18.237707 elapsed=107.3s
+[start] results/epsilon_energy/ppl/opt-350m_128_512_eps0.0625.json
+[sample] opt-350m 128/512 epsilon=0.0625 1/4
+[sample] opt-350m 128/512 epsilon=0.0625 2/4
+[sample] opt-350m 128/512 epsilon=0.0625 3/4
+[sample] opt-350m 128/512 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_512_eps0.0625.json PPL=18.311410 elapsed=107.0s
+[start] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.0.json
+[sample] opt-350m 128/1024 epsilon=0.0 1/4
+[sample] opt-350m 128/1024 epsilon=0.0 2/4
+[sample] opt-350m 128/1024 epsilon=0.0 3/4
+[sample] opt-350m 128/1024 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.0.json PPL=15.922493 elapsed=148.9s
+[start] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.00390625.json
+[sample] opt-350m 128/1024 epsilon=0.00390625 1/4
+[sample] opt-350m 128/1024 epsilon=0.00390625 2/4
+[sample] opt-350m 128/1024 epsilon=0.00390625 3/4
+[sample] opt-350m 128/1024 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.00390625.json PPL=15.894639 elapsed=189.9s
+[start] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.0078125.json
+[sample] opt-350m 128/1024 epsilon=0.0078125 1/4
+[sample] opt-350m 128/1024 epsilon=0.0078125 2/4
+[sample] opt-350m 128/1024 epsilon=0.0078125 3/4
+[sample] opt-350m 128/1024 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.0078125.json PPL=15.911682 elapsed=190.7s
+[start] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.015625.json
+[sample] opt-350m 128/1024 epsilon=0.015625 1/4
+[sample] opt-350m 128/1024 epsilon=0.015625 2/4
+[sample] opt-350m 128/1024 epsilon=0.015625 3/4
+[sample] opt-350m 128/1024 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.015625.json PPL=15.932042 elapsed=192.0s
+[start] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.03125.json
+[sample] opt-350m 128/1024 epsilon=0.03125 1/4
+[sample] opt-350m 128/1024 epsilon=0.03125 2/4
+[sample] opt-350m 128/1024 epsilon=0.03125 3/4
+[sample] opt-350m 128/1024 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.03125.json PPL=15.929395 elapsed=193.2s
+[start] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.0625.json
+[sample] opt-350m 128/1024 epsilon=0.0625 1/4
+[sample] opt-350m 128/1024 epsilon=0.0625 2/4
+[sample] opt-350m 128/1024 epsilon=0.0625 3/4
+[sample] opt-350m 128/1024 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-350m_128_1024_eps0.0625.json PPL=16.084459 elapsed=192.5s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.0.json
+[sample] opt-1.3b 1024/128 epsilon=0.0 1/4
+[sample] opt-1.3b 1024/128 epsilon=0.0 2/4
+[sample] opt-1.3b 1024/128 epsilon=0.0 3/4
+[sample] opt-1.3b 1024/128 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.0.json PPL=10.034185 elapsed=544.0s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.00390625.json
+[sample] opt-1.3b 1024/128 epsilon=0.00390625 1/4
+[sample] opt-1.3b 1024/128 epsilon=0.00390625 2/4
+[sample] opt-1.3b 1024/128 epsilon=0.00390625 3/4
+[sample] opt-1.3b 1024/128 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.00390625.json PPL=9.944583 elapsed=680.5s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.0078125.json
+[sample] opt-1.3b 1024/128 epsilon=0.0078125 1/4
+[sample] opt-1.3b 1024/128 epsilon=0.0078125 2/4
+[sample] opt-1.3b 1024/128 epsilon=0.0078125 3/4
+[sample] opt-1.3b 1024/128 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.0078125.json PPL=10.015722 elapsed=681.8s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.015625.json
+[sample] opt-1.3b 1024/128 epsilon=0.015625 1/4
+[sample] opt-1.3b 1024/128 epsilon=0.015625 2/4
+[sample] opt-1.3b 1024/128 epsilon=0.015625 3/4
+[sample] opt-1.3b 1024/128 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.015625.json PPL=10.050378 elapsed=682.1s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.03125.json
+[sample] opt-1.3b 1024/128 epsilon=0.03125 1/4
+[sample] opt-1.3b 1024/128 epsilon=0.03125 2/4
+[sample] opt-1.3b 1024/128 epsilon=0.03125 3/4
+[sample] opt-1.3b 1024/128 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.03125.json PPL=10.303861 elapsed=680.7s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.0625.json
+[sample] opt-1.3b 1024/128 epsilon=0.0625 1/4
+[sample] opt-1.3b 1024/128 epsilon=0.0625 2/4
+[sample] opt-1.3b 1024/128 epsilon=0.0625 3/4
+[sample] opt-1.3b 1024/128 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_128_eps0.0625.json PPL=10.948050 elapsed=675.7s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.0.json
+[sample] opt-1.3b 1024/512 epsilon=0.0 1/4
+[sample] opt-1.3b 1024/512 epsilon=0.0 2/4
+[sample] opt-1.3b 1024/512 epsilon=0.0 3/4
+[sample] opt-1.3b 1024/512 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.0.json PPL=12.564228 elapsed=725.0s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.00390625.json
+[sample] opt-1.3b 1024/512 epsilon=0.00390625 1/4
+[sample] opt-1.3b 1024/512 epsilon=0.00390625 2/4
+[sample] opt-1.3b 1024/512 epsilon=0.00390625 3/4
+[sample] opt-1.3b 1024/512 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.00390625.json PPL=12.534941 elapsed=908.0s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.0078125.json
+[sample] opt-1.3b 1024/512 epsilon=0.0078125 1/4
+[sample] opt-1.3b 1024/512 epsilon=0.0078125 2/4
+[sample] opt-1.3b 1024/512 epsilon=0.0078125 3/4
+[sample] opt-1.3b 1024/512 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.0078125.json PPL=12.535063 elapsed=910.0s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.015625.json
+[sample] opt-1.3b 1024/512 epsilon=0.015625 1/4
+[sample] opt-1.3b 1024/512 epsilon=0.015625 2/4
+[sample] opt-1.3b 1024/512 epsilon=0.015625 3/4
+[sample] opt-1.3b 1024/512 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.015625.json PPL=12.517497 elapsed=910.4s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.03125.json
+[sample] opt-1.3b 1024/512 epsilon=0.03125 1/4
+[sample] opt-1.3b 1024/512 epsilon=0.03125 2/4
+[sample] opt-1.3b 1024/512 epsilon=0.03125 3/4
+[sample] opt-1.3b 1024/512 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.03125.json PPL=12.647687 elapsed=909.3s
+[start] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.0625.json
+[sample] opt-1.3b 1024/512 epsilon=0.0625 1/4
+[sample] opt-1.3b 1024/512 epsilon=0.0625 2/4
+[sample] opt-1.3b 1024/512 epsilon=0.0625 3/4
+[sample] opt-1.3b 1024/512 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_1024_512_eps0.0625.json PPL=13.317206 elapsed=903.3s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.0.json
+[sample] opt-1.3b 128/512 epsilon=0.0 1/4
+[sample] opt-1.3b 128/512 epsilon=0.0 2/4
+[sample] opt-1.3b 128/512 epsilon=0.0 3/4
+[sample] opt-1.3b 128/512 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.0.json PPL=11.785778 elapsed=302.0s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.00390625.json
+[sample] opt-1.3b 128/512 epsilon=0.00390625 1/4
+[sample] opt-1.3b 128/512 epsilon=0.00390625 2/4
+[sample] opt-1.3b 128/512 epsilon=0.00390625 3/4
+[sample] opt-1.3b 128/512 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.00390625.json PPL=11.757398 elapsed=377.8s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.0078125.json
+[sample] opt-1.3b 128/512 epsilon=0.0078125 1/4
+[sample] opt-1.3b 128/512 epsilon=0.0078125 2/4
+[sample] opt-1.3b 128/512 epsilon=0.0078125 3/4
+[sample] opt-1.3b 128/512 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.0078125.json PPL=11.805010 elapsed=379.0s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.015625.json
+[sample] opt-1.3b 128/512 epsilon=0.015625 1/4
+[sample] opt-1.3b 128/512 epsilon=0.015625 2/4
+[sample] opt-1.3b 128/512 epsilon=0.015625 3/4
+[sample] opt-1.3b 128/512 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.015625.json PPL=11.850070 elapsed=379.0s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.03125.json
+[sample] opt-1.3b 128/512 epsilon=0.03125 1/4
+[sample] opt-1.3b 128/512 epsilon=0.03125 2/4
+[sample] opt-1.3b 128/512 epsilon=0.03125 3/4
+[sample] opt-1.3b 128/512 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.03125.json PPL=12.042981 elapsed=378.2s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.0625.json
+[sample] opt-1.3b 128/512 epsilon=0.0625 1/4
+[sample] opt-1.3b 128/512 epsilon=0.0625 2/4
+[sample] opt-1.3b 128/512 epsilon=0.0625 3/4
+[sample] opt-1.3b 128/512 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_512_eps0.0625.json PPL=12.537523 elapsed=375.7s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.0.json
+[sample] opt-1.3b 128/1024 epsilon=0.0 1/4
+[sample] opt-1.3b 128/1024 epsilon=0.0 2/4
+[sample] opt-1.3b 128/1024 epsilon=0.0 3/4
+[sample] opt-1.3b 128/1024 epsilon=0.0 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.0.json PPL=10.493555 elapsed=543.6s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.00390625.json
+[sample] opt-1.3b 128/1024 epsilon=0.00390625 1/4
+[sample] opt-1.3b 128/1024 epsilon=0.00390625 2/4
+[sample] opt-1.3b 128/1024 epsilon=0.00390625 3/4
+[sample] opt-1.3b 128/1024 epsilon=0.00390625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.00390625.json PPL=10.482512 elapsed=679.7s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.0078125.json
+[sample] opt-1.3b 128/1024 epsilon=0.0078125 1/4
+[sample] opt-1.3b 128/1024 epsilon=0.0078125 2/4
+[sample] opt-1.3b 128/1024 epsilon=0.0078125 3/4
+[sample] opt-1.3b 128/1024 epsilon=0.0078125 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.0078125.json PPL=10.523728 elapsed=681.1s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.015625.json
+[sample] opt-1.3b 128/1024 epsilon=0.015625 1/4
+[sample] opt-1.3b 128/1024 epsilon=0.015625 2/4
+[sample] opt-1.3b 128/1024 epsilon=0.015625 3/4
+[sample] opt-1.3b 128/1024 epsilon=0.015625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.015625.json PPL=10.559923 elapsed=681.6s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.03125.json
+[sample] opt-1.3b 128/1024 epsilon=0.03125 1/4
+[sample] opt-1.3b 128/1024 epsilon=0.03125 2/4
+[sample] opt-1.3b 128/1024 epsilon=0.03125 3/4
+[sample] opt-1.3b 128/1024 epsilon=0.03125 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.03125.json PPL=10.661453 elapsed=680.6s
+[start] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.0625.json
+[sample] opt-1.3b 128/1024 epsilon=0.0625 1/4
+[sample] opt-1.3b 128/1024 epsilon=0.0625 2/4
+[sample] opt-1.3b 128/1024 epsilon=0.0625 3/4
+[sample] opt-1.3b 128/1024 epsilon=0.0625 4/4
+[done] results/epsilon_energy/ppl/opt-1.3b_128_1024_eps0.0625.json PPL=11.158976 elapsed=675.8s
+{"status": "passed", "energy_rows": 120, "ppl_rows": 72}

@@ -1,0 +1,9 @@
+torch 2.7.1+cu126 cuda 12.6 transformers 4.51.3
+device Quadro RTX 8000 bf16 True native False
+opt-125m OK [1, 12, 50272] peak_bytes 271248896 load_and_forward_s 5.636
+opt-350m OK [1, 12, 50272] peak_bytes 678023168 load_and_forward_s 1.526
+opt-1.3b OK [1, 12, 50272] peak_bytes 2647773184 load_and_forward_s 4.756
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 17.48it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 25.90it/s]
+qwen3-4b OK [1, 10, 151936] peak_bytes 8122996224 load_and_forward_s 3.177
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 64.44it/s]
+qwen3-8b OK [1, 10, 151936] peak_bytes 16405242880 load_and_forward_s 5.072

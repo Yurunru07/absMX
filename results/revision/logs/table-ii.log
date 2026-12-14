@@ -1,0 +1,15 @@
+[done] opt-125m/wikitext2/bf16: PPL=33.3556
+[done] opt-125m/wikitext2/ideal_mxint8: PPL=33.3991
+[done] opt-125m/wikitext2/efda_only: PPL=33.5308
+[done] opt-125m/wikitext2/sc_only: PPL=33.5905
+[done] opt-125m/wikitext2/macro_only: PPL=44.2208
+[done] opt-125m/wikitext2/all_errors: PPL=46.0888
+[done] opt-125m/lambada/bf16: PPL=58.6875
+[done] opt-125m/lambada/ideal_mxint8: PPL=58.9706
+[done] opt-125m/lambada/efda_only: PPL=58.9457
+[done] opt-125m/lambada/sc_only: PPL=59.5079
+[done] opt-125m/lambada/macro_only: PPL=78.3244
+[done] opt-125m/lambada/all_errors: PPL=81.5005
+/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision/07_table_ii.csv
+/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision/07_table_ii_wide.csv
+[done] opt-350m/wikitext2/bf16: PPL=26.7989

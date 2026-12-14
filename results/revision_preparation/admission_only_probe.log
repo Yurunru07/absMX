@@ -1,0 +1,18 @@
+Input window offsets: [0] Scoring positions: 512
+Algorithm matches existing EFDA counting on five tested tensor widths.
+Profile + BF16 teacher-forced forward + linear admission counts: 3.794 seconds
+decode fc1 blocks 452100096 skip_rate 0.00039805 hardware_path_rate 0.00050917
+decode fc2 blocks 452100096 skip_rate 0.26333202 hardware_path_rate 0.25422616
+decode k_projection blocks 113025024 skip_rate 0.00349398 hardware_path_rate 0.00368148
+decode lm_head blocks 616535808 skip_rate 2.06e-06 hardware_path_rate 5.038e-05
+decode output_projection blocks 113025024 skip_rate 0.01596154 hardware_path_rate 0.00418339
+decode q_projection blocks 113025024 skip_rate 0.00272 hardware_path_rate 0.00288352
+decode v_projection blocks 113025024 skip_rate 0.00029134 hardware_path_rate 0.00044065
+prefill fc1 blocks 113246208 skip_rate 0.00109941 hardware_path_rate 0.0010657
+prefill fc2 blocks 113246208 skip_rate 0.25004179 hardware_path_rate 0.24376125
+prefill k_projection blocks 28311552 skip_rate 0.00620026 hardware_path_rate 0.0051545
+prefill lm_head blocks 1206528 skip_rate 0.0 hardware_path_rate 0.0
+prefill output_projection blocks 28311552 skip_rate 0.01334826 hardware_path_rate 0.00447722
+prefill q_projection blocks 28311552 skip_rate 0.00546727 hardware_path_rate 0.0044124
+prefill v_projection blocks 28311552 skip_rate 0.00282146 hardware_path_rate 0.00180781
+QK/PV excluded in this timing probe. BF16 activations feed the count; skipped blocks do not change the forward pass.

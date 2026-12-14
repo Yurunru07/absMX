@@ -1,0 +1,26 @@
+Starting opt-125m, 8/2, BF16, one WikiText-2 sample, combined errors, epsilon=2^-6, L=7
+opt-125m 1/2 forwards, 1.2 s, 0.95 GiB peak allocated
+opt-125m 2/2 forwards, 2.0 s, 0.95 GiB peak allocated
+Finished opt-125m: results/revision_preparation/minimal_hardware_ppl/opt-125m_8_2.json, score time=2.1 s
+{
+  "result": "results/revision_preparation/minimal_hardware_ppl/opt-125m_8_2.json",
+  "quality": {
+    "prefill": {
+      "prediction_tokens": 1,
+      "mean_nll": 1.475893497467041,
+      "perplexity": 4.3749430276223595
+    },
+    "decode": {
+      "prediction_tokens": 1,
+      "mean_nll": 2.1500589847564697,
+      "perplexity": 8.585364787894298
+    },
+    "continuation": {
+      "prediction_tokens": 2,
+      "mean_nll": 1.8129762411117554,
+      "perplexity": 6.128660687164258
+    },
+    "elapsed_s": 2.074059941805899
+  },
+  "total_elapsed_s": 6.117365968413651
+}

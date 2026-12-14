@@ -1,0 +1,52 @@
+# 已核对的候选参数，Hybrid 档待确认。
+meta:
+  name: absmx_ieee_iotj_revision_calibration_review
+workload:
+  model: opt-350m
+  mode: both
+  scope: model_matmuls
+  attention_query_tile: 64
+  seq_len: 1024
+  context_len: 1024
+  generated_tokens: 127
+host_attention:
+  enabled: false
+fixed_adc_model:
+  attention_hardware_errors: false
+sc_energy_by_stream_length:
+  3:
+    macro_baseline_fj: 35631.12
+    adc_skip_saving_fj_per_block: 1286.32
+    hybrid_adder_fj_per_tile_invocation: 1898.0
+    provenance: 用户提供《硬件能耗标定核对》L=3 组件级估算，ADC 与加法器工作簿 Sheet1 B9/B12、J69:L69/S80/T180；以 37.450 pJ、1.400 pJ、2.134 pJ 为 L=7 基准，比较器按
+      14.21 fJ/比较，HSAA 随机支路按 L/7；假定电压、时钟、活动率同 L=7，宏其它组件固定。
+  15:
+    macro_baseline_fj: 41087.76
+    adc_skip_saving_fj_per_block: 1627.36
+    hybrid_adder_fj_per_tile_invocation: 2606.0
+    provenance: 用户提供《硬件能耗标定核对》L=15 组件级估算，ADC 与加法器工作簿 Sheet1 B9/B12、J69:L69/S80/T180；以 37.450 pJ、1.400 pJ、2.134 pJ 为 L=7 基准，比较器按
+      14.21 fJ/比较，HSAA 随机支路按 L/7；假定电压、时钟、活动率同 L=7，宏其它组件固定。
+  31:
+    macro_baseline_fj: 48363.28
+    adc_skip_saving_fj_per_block: 2082.08
+    hybrid_adder_fj_per_tile_invocation: 3550.0
+    provenance: 用户提供《硬件能耗标定核对》L=31 组件级估算，ADC 与加法器工作簿 Sheet1 B9/B12、J69:L69/S80/T180；以 37.450 pJ、1.400 pJ、2.134 pJ 为 L=7 基准，比较器按
+      14.21 fJ/比较，HSAA 随机支路按 L/7；假定电压、时钟、活动率同 L=7，宏其它组件固定。
+incremental_energy:
+  efac:
+    macro_baseline_fj: 90365.0
+    adc_skip_saving_fj_per_block: 5150.0
+    hybrid_adder_fj_per_tile_invocation: 6452.0
+    macro_clocks_per_digit: 12
+    provenance: 用户提供《硬件能耗标定核对》+EFAC 档，ADC 与加法器工作簿 Sheet1 Q177/Q173/F76/Q180；a-MX 加 EFAC/ADC 门控，单 bank 节能按 82.4 pJ/16 估算，二进制累加器，12
+      clocks/digit 沿用分析模型。
+energy:
+  hbm_pj_per_bit: 0.0
+  provenance:
+    hbm_pj_per_bit: 修回口径经用户确认。投稿版 PDF 第 8、11 页定义片上效率，LPDDR6 能耗排除，保留片外搬运位数。
+policy:
+  group_size_blocks: 32
+accuracy:
+  text_file: ../../traces/wikitext2_uniform_8x1024_texts.json
+  max_samples: 4
+  vector_chunk: 16

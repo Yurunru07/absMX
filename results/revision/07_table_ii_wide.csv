@@ -1,0 +1,6 @@
+﻿model,context_length,attention_hardware_errors,bf16_wikitext2_ppl,bf16_lambada_ppl,ideal_mxint8_wikitext2_ppl,ideal_mxint8_lambada_ppl,efda_only_wikitext2_ppl,efda_only_lambada_ppl,sc_only_wikitext2_ppl,sc_only_lambada_ppl,macro_only_wikitext2_ppl,macro_only_lambada_ppl,all_errors_wikitext2_ppl,all_errors_lambada_ppl,wikitext2_all_errors_delta_pct_vs_bf16,lambada_all_errors_delta_pct_vs_bf16
+opt-125m,1024,False,33.355582025689216,58.687485941040414,33.39914885685211,58.9705770086934,33.53078819814839,58.945664915279636,33.590489640396356,59.50792295595444,44.22080557084322,78.32440786012201,46.0888361247628,81.50047511304919,38.17428246122916,38.87198234207465
+opt-350m,1024,False,,,,,,,,,,,,,,
+opt-1.3b,1024,False,,,,,,,,,,,,,,
+qwen3-4b,1024,False,,,,,,,,,,,,,,
+qwen3-8b,1024,False,,,,,,,,,,,,,,

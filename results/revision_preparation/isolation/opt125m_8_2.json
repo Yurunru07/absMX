@@ -1,0 +1,91 @@
+{
+  "model": "opt-125m",
+  "prompt_tokens": 8,
+  "output_tokens": 2,
+  "samples": 1,
+  "epsilon": 0.015625,
+  "sc_stream_length": 7,
+  "attention_hardware_errors": false,
+  "offsets": [
+    0
+  ],
+  "results": {
+    "ffn_only": {
+      "prefill": {
+        "prediction_tokens": 1,
+        "mean_nll": 2.724365711212158,
+        "perplexity": 15.246740022911418
+      },
+      "prefill_prompt": {
+        "prediction_tokens": 7,
+        "mean_nll": 6.9873471941266745,
+        "perplexity": 1082.845084817911
+      },
+      "decode": {
+        "prediction_tokens": 1,
+        "mean_nll": 1.1968615055084229,
+        "perplexity": 3.309713088790852
+      },
+      "continuation": {
+        "prediction_tokens": 2,
+        "mean_nll": 1.9606136083602905,
+        "perplexity": 7.103684608372
+      },
+      "elapsed_s": 0.714939346536994
+    },
+    "full": {
+      "prefill": {
+        "prediction_tokens": 1,
+        "mean_nll": 3.2186739444732666,
+        "perplexity": 24.99495349953854
+      },
+      "decode": {
+        "prediction_tokens": 1,
+        "mean_nll": 1.5820839405059814,
+        "perplexity": 4.865083799704601
+      },
+      "continuation": {
+        "prediction_tokens": 2,
+        "mean_nll": 2.400378942489624,
+        "perplexity": 11.027354322092618
+      },
+      "elapsed_s": 1.822956851683557
+    },
+    "full_without_lm_head": {
+      "prefill": {
+        "prediction_tokens": 1,
+        "mean_nll": 3.2475602626800537,
+        "perplexity": 25.727494956174134
+      },
+      "decode": {
+        "prediction_tokens": 1,
+        "mean_nll": 1.8557164669036865,
+        "perplexity": 6.396279331776371
+      },
+      "continuation": {
+        "prediction_tokens": 2,
+        "mean_nll": 2.55163836479187,
+        "perplexity": 12.82810368864227
+      },
+      "elapsed_s": 1.7937965570017695
+    },
+    "ffn_plus_lm_head": {
+      "prefill": {
+        "prediction_tokens": 1,
+        "mean_nll": 2.795962333679199,
+        "perplexity": 16.37838264091921
+      },
+      "decode": {
+        "prediction_tokens": 1,
+        "mean_nll": 1.590591549873352,
+        "perplexity": 4.906650598540833
+      },
+      "continuation": {
+        "prediction_tokens": 2,
+        "mean_nll": 2.1932769417762756,
+        "perplexity": 8.964541314991918
+      },
+      "elapsed_s": 0.48357634618878365
+    }
+  }
+}

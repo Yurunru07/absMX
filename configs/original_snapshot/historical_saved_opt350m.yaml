@@ -1,0 +1,35 @@
+meta:
+  name: historical_saved_opt350m_summary
+  description: >-
+    Reproduces py/absmx_power_opt350m_ffn_both.summary.json. This is a historical
+    compatibility point, not the current absmx_power_model.py default.
+
+workload:
+  model: opt-350m
+  mode: both
+  scope: ffn
+  batch_size: 1
+  seq_len: 512
+  context_len: 512
+  generated_tokens: 1
+
+energy:
+  hybrid_adder_fj_per_tile_invocation: 14468.8
+  mx_controller_fj_per_chip_wave: 0.0
+  numeric_weight_update_fj_per_window: 0.0
+  numeric_input_update_fj_per_vector: 0.0
+  provenance:
+    hybrid_adder_fj_per_tile_invocation: historical tile-other parameterization
+    mx_controller_fj_per_chip_wave: controller absent from historical model
+    numeric_weight_update_fj_per_window: excluded by historical saved summary
+    numeric_input_update_fj_per_vector: excluded by historical saved summary
+
+latency:
+  model: legacy47
+
+calibration:
+  enabled: false
+
+policy:
+  default_modes:
+    - {precision_bits: 8, digit_bits: 4, fraction: 1.0}

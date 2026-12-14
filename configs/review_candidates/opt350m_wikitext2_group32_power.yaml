@@ -1,0 +1,51 @@
+meta:
+  name: opt350m_wikitext2_group32_review_candidate
+  description: >-
+    Review-only candidate using the latest discussion values: one chip-shared
+    MX controller, fixed p=8/r=4 admitted execution, WikiText-2 group-of-32
+    logical skip trace, and the 37.454279 pJ absMX macro energy inferred from
+    27.34 TOPS/W for a 32x16 MVM. This is not a final sign-off configuration.
+
+workload:
+  model: opt-350m
+  mode: both
+  scope: ffn
+  batch_size: 1
+  seq_len: 1024
+  context_len: 1024
+  generated_tokens: 128
+
+hardware:
+  mx_block_size: 32
+  resident_k: 1024
+  resident_n: 64
+
+policy:
+  trace_csv: ../../traces/opt350m_wikitext2_group32_range2m6_trace.csv
+  group_size_blocks: 32
+
+latency:
+  model: paper_phase
+
+calibration:
+  enabled: false
+
+energy:
+  # User-confirmed 2026-07-24: 37.45 pJ per 32x16 MVM (from macro EE
+  # 27.34 TOPS/W with 1024 OPs per invocation).
+  macro_baseline_fj: 37450.0
+  # User-supplied 2026-07-24: each skipped bank in an invoked macro
+  # refunds its per-bank ADC energy of 1.4 pJ.
+  adc_skip_saving_fj_per_block: 1400.0
+  hybrid_adder_fj_per_tile_invocation: 2134.0
+  # Post-synthesis optimized controller energy per chip wave (2026-07-24).
+  mx_controller_fj_per_chip_wave: 158010.0
+  # Review decision 2026-07-24: aggregated on-chip movement chain at
+  # 150 fJ/bit (chip buffer -> tile -> macro); tile hop folded in.
+  chip_sram_rw_fj_per_bit: 150.0
+  tile_reg_write_fj_per_bit: 0.0
+  hbm_pj_per_bit: 0.0
+
+accuracy:
+  policy_mode: default_precision
+

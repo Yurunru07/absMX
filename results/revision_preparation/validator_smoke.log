@@ -1,0 +1,2 @@
+/tmp/absmx-validator-_borlo02/validation.json: 12769 validation errors
+Duplicate and missing cases, blank values, missing calibration and CSV BOM handling verified.

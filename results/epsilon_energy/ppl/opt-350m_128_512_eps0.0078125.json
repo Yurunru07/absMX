@@ -1,0 +1,24 @@
+{
+  "model": "opt-350m",
+  "prompt_tokens": 128,
+  "output_tokens": 512,
+  "epsilon": 0.0078125,
+  "samples": 4,
+  "offsets": [
+    0,
+    70656,
+    141312,
+    211968
+  ],
+  "seed": 7,
+  "vector_chunk": 16,
+  "stream_length": 7,
+  "dtype": "float32",
+  "error_scope": "ffn",
+  "sc_split_mode": "merged_low_bits",
+  "input_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+  "ppl": 18.088731632564116,
+  "mean_nll": 2.895289182662964,
+  "prediction_tokens": 2048,
+  "elapsed_s": 106.02407631836832
+}

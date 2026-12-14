@@ -1,0 +1,59 @@
+meta:
+  name: opt125m_dynamic_admission_e2e
+  description: >-
+    End-to-end admission-only development configuration. The e2e command
+    profiles MX-controller admit/skip decisions and feeds the observed FC1/FC2
+    admission fractions back into the analytic hardware model.
+
+workload:
+  model: opt-125m
+  mode: both
+  scope: ffn
+  batch_size: 1
+  seq_len: 64
+  context_len: 64
+  generated_tokens: 1
+
+policy:
+  default_modes:
+    - {precision_bits: 8, digit_bits: 4, fraction: 1.0}
+  importance_rules:
+    - {min_exponent_gap: 7, precision_bits: 0, digit_bits: 4}
+    - {min_exponent_gap: 0, precision_bits: 8, digit_bits: 4}
+  # A 1024x64 matrix tile has 32 input MX blocks per output channel.
+  group_size_blocks: 32
+
+accuracy:
+  model_dir: ../../MACRO26_models/models--facebook--opt-125m/snapshots/27dcfa74d334bc871f3234de431e71c6eeba5dd6
+  text_file: ../../c4_local_samples.json
+  max_samples: 1
+  max_length: 32
+  device: auto
+  dtype: auto
+  seed: 7
+  scope: ffn
+  policy_mode: importance_rules
+  quantize_weights: true
+  adc_numeric_model: per_digit_fixed6
+  inject_fixed_adc_error: false
+  # Keep the [output_channel, input_block] exponent map; do not collapse
+  # output channels with max/mean/pXX before scheduling.
+  weight_importance_reduction: none
+  run_baseline: true
+
+fixed_adc_model:
+  input_mapping: full_scale
+  full_scale_fraction: 0.15
+  transfer_model: paper_sndr_surrogate
+  paper_sndr_db: 37.0
+  nonideality_model: none
+
+area:
+  # Equal to the old BPU is only an area budget. Replace with synthesis.
+  mx_controller_chip_mm2: 0.2176
+  global_lut_and_control_mm2: 0.0
+
+energy:
+  mx_controller_fj_per_chip_wave: 350853.0
+  hybrid_adder_fj_per_tile_invocation: 2134.0
+  hbm_pj_per_bit: 0.0

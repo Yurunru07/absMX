@@ -1,0 +1,41 @@
+meta:
+  name: opt350m_mx_controller_no_skip
+  description: >-
+    Admission-only absMX with no skip in this configuration. Every admitted
+    operation uses the fixed two-cycle 4-bit-digit MXINT8 datapath. The
+    chip-shared MX controller is charged once per 4x4-tile parallel wave.
+
+workload:
+  model: opt-350m
+  mode: both
+  scope: ffn
+  batch_size: 1
+  seq_len: 512
+  context_len: 512
+  generated_tokens: 1
+
+latency:
+  # paper_phase gives 24 clocks for prefill and 45 for decode at p=8,r=4.
+  # Set to legacy47 to reproduce the older Python model's 47 clocks everywhere.
+  model: paper_phase
+
+calibration:
+  # Directly estimate energy from the supplied per-action values. Enabling
+  # the historical anchors would force the result back to the old TOPS/W.
+  enabled: false
+  phase_tops_per_w:
+    prefill: 21.50
+    decode: 1.45
+
+energy:
+  mx_controller_fj_per_chip_wave: 350853.0
+  hybrid_adder_fj_per_tile_invocation: 2134.0
+
+policy:
+  default_modes:
+    - {precision_bits: 8, digit_bits: 4, fraction: 1.0}
+  overrides: {}
+
+accuracy:
+  policy_mode: default_precision
+  inject_fixed_adc_error: false

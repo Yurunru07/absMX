@@ -1,0 +1,6 @@
+phase,workload_pattern,precision_bits,digit_bits,fraction,provenance
+*,fc1,0,4,0.00182819,local OPT-350M activation+weight exponent trace
+*,fc1,8,4,0.99817181,derived complement
+*,fc2,0,4,0.10171973,local OPT-350M activation+weight exponent trace
+*,fc2,8,4,0.89828027,derived complement
+

@@ -1,0 +1,24 @@
+{
+  "model": "opt-125m",
+  "prompt_tokens": 128,
+  "output_tokens": 512,
+  "epsilon": 0.00390625,
+  "samples": 4,
+  "offsets": [
+    0,
+    70656,
+    141312,
+    211968
+  ],
+  "seed": 7,
+  "vector_chunk": 16,
+  "stream_length": 7,
+  "dtype": "float32",
+  "error_scope": "ffn",
+  "sc_split_mode": "merged_low_bits",
+  "input_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+  "ppl": 22.450000437554387,
+  "mean_nll": 3.1112906336784363,
+  "prediction_tokens": 2048,
+  "elapsed_s": 31.516644942574203
+}

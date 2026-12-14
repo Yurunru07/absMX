@@ -1,0 +1,30 @@
+meta:
+  name: absmx_ieee_iotj_revision
+workload:
+  model: opt-350m
+  mode: both
+  scope: model_matmuls
+  # Skip fully masked blocks; the diagonal query tile still processes padding.
+  attention_query_tile: 64
+  seq_len: 1024
+  context_len: 1024
+  # 128 output tokens include the first prediction from prefill.
+  generated_tokens: 127
+host_attention:
+  enabled: false
+fixed_adc_model:
+  # Keep MXINT8 and EFDA in all attention matmuls, with ideal conversions.
+  attention_hardware_errors: false
+# Add a calibrated entry for each non-default stream length to report energy.
+sc_energy_by_stream_length: {}
+# Measured or explicitly estimated intermediate hardware profiles for Fig. 19.
+incremental_energy: {}
+energy:
+  # Set a calibrated external memory coefficient for the full transfer-energy boundary.
+  hbm_pj_per_bit: 0.0
+policy:
+  group_size_blocks: 32
+accuracy:
+  text_file: ../../traces/wikitext2_uniform_8x1024_texts.json
+  max_samples: 4
+  vector_chunk: 16

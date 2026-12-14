@@ -1,0 +1,42 @@
+meta:
+  name: opt350m_wikitext2_group32_accuracy_review
+  description: >-
+    End-to-end accuracy review configuration for fixed p=8/r=4 execution with
+    exponent-gap admission. The controller compares 32 input MX blocks per
+    output channel and skips when the product-exponent gap is greater than 6.
+
+workload:
+  model: opt-350m
+  mode: prefill
+  scope: ffn
+  batch_size: 1
+  seq_len: 1024
+  context_len: 1024
+  generated_tokens: 0
+
+policy:
+  trace_csv: null
+  group_size_blocks: 32
+  default_modes:
+    - {precision_bits: 8, digit_bits: 4, fraction: 1.0}
+  importance_rules:
+    - {min_exponent_gap: 7, precision_bits: 0, digit_bits: 4}
+    - {min_exponent_gap: 0, precision_bits: 8, digit_bits: 4}
+
+accuracy:
+  model_dir: ../../../py/MACRO26_models/models--facebook--opt-350m/snapshots/08ab08cc4b72ff5593870b5d527cf4230323703c
+  text_file: ../../traces/wikitext2_uniform_8x1024_texts.json
+  max_samples: 8
+  max_length: 1024
+  device: auto
+  dtype: float32
+  seed: 7
+  scope: ffn
+  policy_mode: importance_rules
+  quantize_weights: true
+  weight_encoding: e8m0
+  adc_numeric_model: per_digit_fixed6
+  inject_fixed_adc_error: true
+  weight_importance_reduction: none
+  run_baseline: true
+

@@ -1,0 +1,94 @@
+{
+  "protocol": {
+    "config_sha256": "5adc5bb1f5b2be6ce413f8560d9c7724731787c79333aeb11dbbd7ed0eef89c4",
+    "text_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+    "source_sha256": {
+      "__init__.py": "c63b74331fe8a98e8cab15639d3d60b94323e77c1fa34b2b1e47ea895edc692f",
+      "accuracy.py": "3782e3189205c77e2ceb8ea8004c79a3e3dc16bf45a9822989c182c1c222a6af",
+      "attention.py": "02d6e2b49cb450f375e91cc83821f4b15e1c1af7d9eaf12b26d53ede2dce2a55",
+      "cim_attention_numeric.py": "c9775e407e557b9dedcfe12c38c87bab1f73ebd6bfb3b6c0e8852b1b3e7ba3d2",
+      "cli.py": "fbfbb6c2702b28a35b2362aba99c462c344593bafc9132fe2a92a2df72f5bc2e",
+      "cnn_accuracy.py": "20077c5ec3297439560b76c8906e52d7bb91b9d3b7f9f53519f045bd2b413b03",
+      "config.py": "ab9fea1d7593c80a65ab6ecedefbf9837f6fb3f7b0d2f0c260545d5d584d92d7",
+      "datapaths.py": "4ad3f894e6198881b3a31d38661635c35b56d5c60f7020ce0e75403d41c6a802",
+      "downstream.py": "7bdc9c71b50ab14e7546f8d04960b46bccdfc778634b2f164f067fa01389a624",
+      "error_ablation.py": "50a4506b32ea6c50ecf226f0bce595483e10d29ee24503e71f4cd33a548a8afc",
+      "hardware.py": "384517020688af64fa00173e0f6708faf6afe7225ce8206bb0b5809191d2ea6c",
+      "numeric.py": "4ea60e3db27e07c2366c8653de95d807d5e4e3b22e1b7448bb197b6f09698e06",
+      "reporting.py": "ce77268f7458026d8968c184618b27a7fd9299e5df9c63c41787a424e4e72b49",
+      "scheduler.py": "e4165e0a86f0ac765c07f87f2ee0ec09a77fd8d4cb9bb8632cf184859df0ea01",
+      "sensitivity.py": "fb0871e0972ea34e05b3966b9d88635a13aa2e7849a2bc72d7bc8badc78807e8",
+      "workloads.py": "3318b7023cd9b739e8527bf32f315c71b6cab66fd8193cd05829755f9830381e"
+    },
+    "gpu": "Quadro RTX 8000",
+    "torch": "2.7.1+cu126",
+    "model_root": "/data/models",
+    "transformers": "4.51.3",
+    "tokens_sha256": "ba15714179f5a31284d8a9558a14c5e32e3f8c9fe198dd77ab3f1f1d62224ee8",
+    "combined_result_sha256": "0ab24ace925c27a674b7b792b3d34098267af7ced8d1741f648ec52d8f23d825"
+  },
+  "model": "opt-125m",
+  "prompt_tokens": 128,
+  "output_tokens": 512,
+  "samples": 1,
+  "offsets": [
+    0
+  ],
+  "seed": 7,
+  "dtype": "bfloat16",
+  "combined_file": "results/revision_preparation/timing_optimized/opt-125m_128_512.json",
+  "combined": {
+    "prefill": {
+      "prediction_tokens": 1,
+      "mean_nll": 0.46583569049835205,
+      "perplexity": 1.593345176087213
+    },
+    "decode": {
+      "prediction_tokens": 511,
+      "mean_nll": 3.2574217303808624,
+      "perplexity": 25.982460919762122
+    },
+    "continuation": {
+      "prediction_tokens": 512,
+      "mean_nll": 3.251969413896717,
+      "perplexity": 25.841181818968067
+    },
+    "elapsed_s": 403.5136853531003
+  },
+  "bf16": {
+    "prefill": {
+      "prediction_tokens": 1,
+      "mean_nll": 0.41080981492996216,
+      "perplexity": 1.5080385228710882
+    },
+    "decode": {
+      "prediction_tokens": 511,
+      "mean_nll": 2.8730345575866294,
+      "perplexity": 17.690620035016078
+    },
+    "continuation": {
+      "prediction_tokens": 512,
+      "mean_nll": 2.868225524886128,
+      "perplexity": 17.60574950092764
+    },
+    "elapsed_s": 5.647120592184365
+  },
+  "ideal_mxint8": {
+    "prefill": {
+      "prediction_tokens": 1,
+      "mean_nll": 0.45408856868743896,
+      "perplexity": 1.5747374637289795
+    },
+    "decode": {
+      "prediction_tokens": 511,
+      "mean_nll": 2.8756861109403875,
+      "perplexity": 17.737589901934673
+    },
+    "continuation": {
+      "prediction_tokens": 512,
+      "mean_nll": 2.8709564282406745,
+      "perplexity": 17.653894811472426
+    },
+    "elapsed_s": 213.97205280233175
+  }
+}

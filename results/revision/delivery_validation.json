@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "scope": "final agreed revision scope",
+  "rows": {
+    "01_efda": 36,
+    "02_stream": 24,
+    "04_energy_efficiency": 160,
+    "05_incremental": 160,
+    "06_energy_breakdown": 240,
+    "07_table_ii": 60,
+    "07_table_ii_wide": 5
+  },
+  "missing_rows": {
+    "01_efda": 0,
+    "02_stream": 0,
+    "04_energy_efficiency": 0,
+    "05_incremental": 0,
+    "06_energy_breakdown": 0,
+    "07_table_ii": 0,
+    "07_table_ii_wide": 0
+  },
+  "precision_checkpoints": 54,
+  "energy_traces": 20,
+  "missing_stream_profiles": [],
+  "missing_incremental_profiles": [],
+  "external_memory_energy_modeled": false,
+  "external_memory_pj_per_bit": 0,
+  "table_ii_source": {
+    "file": "absMX Exponent-First Data Admission and analog-binary-stochastic Hybrid CIM for IoT edge Inference.1030 (1).pdf",
+    "sha256": "8a4251586ffc38e174b9e040fc324fc059ba990c9c155dc336fb2e1b1843b56f",
+    "pdf_page": 9
+  },
+  "hellaswag": "outside agreed scope",
+  "checks": [
+    "unique keys and complete coverage",
+    "finite required values",
+    "precision checkpoints, references and token counts",
+    "a-MX normalization",
+    "energy detail sums to 100% and reconciles to absMX total",
+    "Table II agrees with manuscript"
+  ]
+}

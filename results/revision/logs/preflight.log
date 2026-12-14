@@ -1,0 +1,5 @@
+opt-125m: 4 length pairs, 4 samples, 10 distinct numeric cases per pair, 8688 decode steps per sweep point; device=cuda, dtype=torch.bfloat16, GPU={'name': 'Quadro RTX 8000', 'total_bytes': 47559868416, 'cuda': '12.6'}
+opt-350m: 4 length pairs, 4 samples, 10 distinct numeric cases per pair, 8688 decode steps per sweep point; device=cuda, dtype=torch.bfloat16, GPU={'name': 'Quadro RTX 8000', 'total_bytes': 47559868416, 'cuda': '12.6'}
+opt-1.3b: 4 length pairs, 4 samples, 10 distinct numeric cases per pair, 8688 decode steps per sweep point; device=cuda, dtype=torch.bfloat16, GPU={'name': 'Quadro RTX 8000', 'total_bytes': 47559868416, 'cuda': '12.6'}
+qwen3-4b: 4 length pairs, 4 samples, 10 distinct numeric cases per pair, 8688 decode steps per sweep point; device=cuda, dtype=torch.bfloat16, GPU={'name': 'Quadro RTX 8000', 'total_bytes': 47559868416, 'cuda': '12.6'}
+qwen3-8b: 4 length pairs, 4 samples, 10 distinct numeric cases per pair, 8688 decode steps per sweep point; device=cuda, dtype=torch.bfloat16, GPU={'name': 'Quadro RTX 8000', 'total_bytes': 47559868416, 'cuda': '12.6'}

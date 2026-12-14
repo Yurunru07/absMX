@@ -1,0 +1,249 @@
+[start] opt-125m/wikitext2 epsilon=0.0 L=7
+[done] results/old_scope_precision/opt-125m_wikitext2_eps0.0_L7.json: PPL=35.0685 elapsed=64.8s
+[start] opt-125m/wikitext2 epsilon=0.00390625 L=7
+[done] results/old_scope_precision/opt-125m_wikitext2_eps0.00390625_L7.json: PPL=35.0456 elapsed=85.9s
+[start] opt-125m/wikitext2 epsilon=0.0078125 L=7
+[done] results/old_scope_precision/opt-125m_wikitext2_eps0.0078125_L7.json: PPL=35.0419 elapsed=86.7s
+[start] opt-125m/wikitext2 epsilon=0.015625 L=7
+[done] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L7.json: PPL=35.2203 elapsed=86.8s
+[start] opt-125m/wikitext2 epsilon=0.03125 L=7
+[done] results/old_scope_precision/opt-125m_wikitext2_eps0.03125_L7.json: PPL=35.4485 elapsed=86.7s
+[start] opt-125m/wikitext2 epsilon=0.0625 L=7
+[done] results/old_scope_precision/opt-125m_wikitext2_eps0.0625_L7.json: PPL=36.5731 elapsed=86.0s
+[start] opt-125m/wikitext2 epsilon=0.015625 L=3
+[done] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L3.json: PPL=35.3065 elapsed=82.4s
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L7.json
+[start] opt-125m/wikitext2 epsilon=0.015625 L=15
+[done] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L15.json: PPL=35.1081 elapsed=93.9s
+[start] opt-125m/wikitext2 epsilon=0.015625 L=31
+[done] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L31.json: PPL=35.1256 elapsed=203.5s
+[start] opt-125m/lambada epsilon=0.0 L=7
+Traceback (most recent call last):
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_old_scope_precision.py", line 141, in <module>
+    main()
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_old_scope_precision.py", line 109, in main
+    off = run_point(args.output_dir, model, dataset, text_file, 0.0, 7, True)
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_old_scope_precision.py", line 85, in run_point
+    raise RuntimeError(f"Invalid precision result for {path}")
+RuntimeError: Invalid precision result for results/old_scope_precision/opt-125m_lambada_eps0.0_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.00390625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0078125_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.03125_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L3.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L15.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L31.json
+[start] opt-125m/lambada epsilon=0.0 L=7
+Traceback (most recent call last):
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_old_scope_precision.py", line 146, in <module>
+    main()
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_old_scope_precision.py", line 114, in main
+    off = run_point(args.output_dir, model, dataset, text_file, 0.0, 7, True)
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_old_scope_precision.py", line 85, in run_point
+    raise RuntimeError(f"Invalid precision result for {path}")
+RuntimeError: Invalid precision result for results/old_scope_precision/opt-125m_lambada_eps0.0_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.00390625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0078125_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.03125_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L3.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L15.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L31.json
+[start] opt-125m/lambada epsilon=0.0 L=7
+[done] results/old_scope_precision/opt-125m_lambada_eps0.0_L7.json: PPL=63.0802 elapsed=28.0s
+[start] opt-125m/lambada epsilon=0.00390625 L=7
+[done] results/old_scope_precision/opt-125m_lambada_eps0.00390625_L7.json: PPL=63.3194 elapsed=38.0s
+[start] opt-125m/lambada epsilon=0.0078125 L=7
+[done] results/old_scope_precision/opt-125m_lambada_eps0.0078125_L7.json: PPL=63.4566 elapsed=29.6s
+[start] opt-125m/lambada epsilon=0.015625 L=7
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.00390625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0078125_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.03125_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L3.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L15.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L31.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.0_L7.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.00390625_L7.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.0078125_L7.json
+[start] opt-125m/lambada epsilon=0.015625 L=7
+[done] results/old_scope_precision/opt-125m_lambada_eps0.015625_L7.json: PPL=62.9982 elapsed=32.5s
+[start] opt-125m/lambada epsilon=0.03125 L=7
+[done] results/old_scope_precision/opt-125m_lambada_eps0.03125_L7.json: PPL=64.1138 elapsed=31.7s
+[start] opt-125m/lambada epsilon=0.0625 L=7
+[done] results/old_scope_precision/opt-125m_lambada_eps0.0625_L7.json: PPL=67.6285 elapsed=32.7s
+[start] opt-125m/lambada epsilon=0.015625 L=3
+[done] results/old_scope_precision/opt-125m_lambada_eps0.015625_L3.json: PPL=63.2404 elapsed=31.8s
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.015625_L7.json
+[start] opt-125m/lambada epsilon=0.015625 L=15
+[done] results/old_scope_precision/opt-125m_lambada_eps0.015625_L15.json: PPL=63.2473 elapsed=33.3s
+[start] opt-125m/lambada epsilon=0.015625 L=31
+[done] results/old_scope_precision/opt-125m_lambada_eps0.015625_L31.json: PPL=63.215 elapsed=53.9s
+[start] opt-350m/wikitext2 epsilon=0.0 L=7
+[done] results/old_scope_precision/opt-350m_wikitext2_eps0.0_L7.json: PPL=27.2178 elapsed=643.9s
+[start] opt-350m/wikitext2 epsilon=0.00390625 L=7
+[done] results/old_scope_precision/opt-350m_wikitext2_eps0.00390625_L7.json: PPL=27.2311 elapsed=827.6s
+[start] opt-350m/wikitext2 epsilon=0.0078125 L=7
+[done] results/old_scope_precision/opt-350m_wikitext2_eps0.0078125_L7.json: PPL=27.2548 elapsed=835.7s
+[start] opt-350m/wikitext2 epsilon=0.015625 L=7
+[done] results/old_scope_precision/opt-350m_wikitext2_eps0.015625_L7.json: PPL=27.2209 elapsed=863.8s
+[start] opt-350m/wikitext2 epsilon=0.03125 L=7
+[done] results/old_scope_precision/opt-350m_wikitext2_eps0.03125_L7.json: PPL=27.2368 elapsed=884.8s
+[start] opt-350m/wikitext2 epsilon=0.0625 L=7
+[done] results/old_scope_precision/opt-350m_wikitext2_eps0.0625_L7.json: PPL=27.5223 elapsed=883.1s
+[start] opt-350m/wikitext2 epsilon=0.015625 L=3
+[done] results/old_scope_precision/opt-350m_wikitext2_eps0.015625_L3.json: PPL=27.2987 elapsed=851.3s
+[resume] results/old_scope_precision/opt-350m_wikitext2_eps0.015625_L7.json
+[start] opt-350m/wikitext2 epsilon=0.015625 L=15
+[done] results/old_scope_precision/opt-350m_wikitext2_eps0.015625_L15.json: PPL=27.2018 elapsed=941.3s
+[start] opt-350m/wikitext2 epsilon=0.015625 L=31
+[done] results/old_scope_precision/opt-350m_wikitext2_eps0.015625_L31.json: PPL=27.1837 elapsed=1806.4s
+[start] opt-350m/lambada epsilon=0.0 L=7
+[done] results/old_scope_precision/opt-350m_lambada_eps0.0_L7.json: PPL=54.1063 elapsed=76.7s
+[start] opt-350m/lambada epsilon=0.00390625 L=7
+[done] results/old_scope_precision/opt-350m_lambada_eps0.00390625_L7.json: PPL=54.2964 elapsed=92.5s
+[start] opt-350m/lambada epsilon=0.0078125 L=7
+[done] results/old_scope_precision/opt-350m_lambada_eps0.0078125_L7.json: PPL=54.5238 elapsed=92.7s
+[start] opt-350m/lambada epsilon=0.015625 L=7
+[done] results/old_scope_precision/opt-350m_lambada_eps0.015625_L7.json: PPL=53.9591 elapsed=92.9s
+[start] opt-350m/lambada epsilon=0.03125 L=7
+[done] results/old_scope_precision/opt-350m_lambada_eps0.03125_L7.json: PPL=54.4671 elapsed=93.1s
+[start] opt-350m/lambada epsilon=0.0625 L=7
+[done] results/old_scope_precision/opt-350m_lambada_eps0.0625_L7.json: PPL=54.5808 elapsed=93.0s
+[start] opt-350m/lambada epsilon=0.015625 L=3
+[done] results/old_scope_precision/opt-350m_lambada_eps0.015625_L3.json: PPL=54.3464 elapsed=90.6s
+[resume] results/old_scope_precision/opt-350m_lambada_eps0.015625_L7.json
+[start] opt-350m/lambada epsilon=0.015625 L=15
+[done] results/old_scope_precision/opt-350m_lambada_eps0.015625_L15.json: PPL=54.1799 elapsed=98.0s
+[start] opt-350m/lambada epsilon=0.015625 L=31
+[done] results/old_scope_precision/opt-350m_lambada_eps0.015625_L31.json: PPL=54.0953 elapsed=171.2s
+[start] opt-1.3b/wikitext2 epsilon=0.0 L=7
+[done] results/old_scope_precision/opt-1.3b_wikitext2_eps0.0_L7.json: PPL=17.8153 elapsed=2097.4s
+[start] opt-1.3b/wikitext2 epsilon=0.00390625 L=7
+Traceback (most recent call last):
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_old_scope_precision.py", line 146, in <module>
+    main()
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_old_scope_precision.py", line 117, in main
+    record = run_point(args.output_dir, model, dataset, text_file, epsilon, 7, False)
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_old_scope_precision.py", line 82, in run_point
+    result = run_accuracy(config)
+  File "/data/coding/absMX_evaluation_review_bundle_20260723/simulator/absmx_simulator/accuracy.py", line 440, in run_accuracy
+    scheduled = _perplexity(
+  File "/data/coding/absMX_evaluation_review_bundle_20260723/simulator/absmx_simulator/accuracy.py", line 109, in _perplexity
+    outputs = model(
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/transformers/models/opt/modeling_opt.py", line 1193, in forward
+    outputs = self.model.decoder(
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/transformers/models/opt/modeling_opt.py", line 938, in forward
+    layer_outputs = decoder_layer(
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/transformers/models/opt/modeling_opt.py", line 449, in forward
+    hidden_states = self.fc1(hidden_states)
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1857, in _call_impl
+    return inner()
+  File "/data/miniconda/envs/torch/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1794, in inner
+    args_result = hook(self, args)
+  File "/data/coding/absMX_evaluation_review_bundle_20260723/simulator/absmx_simulator/accuracy.py", line 192, in hook
+    precision, digit, _ = mode_maps_from_importance(
+  File "/data/coding/absMX_evaluation_review_bundle_20260723/simulator/absmx_simulator/numeric.py", line 242, in mode_maps_from_importance
+    torch.zeros_like(segment_gap, dtype=torch.int32),
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1024.00 MiB. GPU 0 has a total capacity of 44.29 GiB of which 1011.75 MiB is free. Process 22665 has 19.37 GiB memory in use. Including non-PyTorch memory, this process has 23.93 GiB memory in use. Of the allocated memory 22.55 GiB is allocated by PyTorch, and 1.19 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.00390625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0078125_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.03125_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.0625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L3.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L15.json
+[resume] results/old_scope_precision/opt-125m_wikitext2_eps0.015625_L31.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.0_L7.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.00390625_L7.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.0078125_L7.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.03125_L7.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.0625_L7.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.015625_L3.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.015625_L15.json
+[resume] results/old_scope_precision/opt-125m_lambada_eps0.015625_L31.json
+[resume] results/old_scope_precision/opt-350m_wikitext2_eps0.0_L7.json
+[resume] results/old_scope_precision/opt-350m_wikitext2_eps0.00390625_L7.json
+[resume] results/old_scope_precision/opt-350m_wikitext2_eps0.0078125_L7.json
+[resume] results/old_scope_precision/opt-350m_wikitext2_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-350m_wikitext2_eps0.03125_L7.json
+[resume] results/old_scope_precision/opt-350m_wikitext2_eps0.0625_L7.json
+[resume] results/old_scope_precision/opt-350m_wikitext2_eps0.015625_L3.json
+[resume] results/old_scope_precision/opt-350m_wikitext2_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-350m_wikitext2_eps0.015625_L15.json
+[resume] results/old_scope_precision/opt-350m_wikitext2_eps0.015625_L31.json
+[resume] results/old_scope_precision/opt-350m_lambada_eps0.0_L7.json
+[resume] results/old_scope_precision/opt-350m_lambada_eps0.00390625_L7.json
+[resume] results/old_scope_precision/opt-350m_lambada_eps0.0078125_L7.json
+[resume] results/old_scope_precision/opt-350m_lambada_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-350m_lambada_eps0.03125_L7.json
+[resume] results/old_scope_precision/opt-350m_lambada_eps0.0625_L7.json
+[resume] results/old_scope_precision/opt-350m_lambada_eps0.015625_L3.json
+[resume] results/old_scope_precision/opt-350m_lambada_eps0.015625_L7.json
+[resume] results/old_scope_precision/opt-350m_lambada_eps0.015625_L15.json
+[resume] results/old_scope_precision/opt-350m_lambada_eps0.015625_L31.json
+[resume] results/old_scope_precision/opt-1.3b_wikitext2_eps0.0_L7.json
+[start] opt-1.3b/wikitext2 epsilon=0.00390625 L=7
+[done] results/old_scope_precision/opt-1.3b_wikitext2_eps0.00390625_L7.json: PPL=17.7645 elapsed=1211.9s
+[start] opt-1.3b/wikitext2 epsilon=0.0078125 L=7
+[done] results/old_scope_precision/opt-1.3b_wikitext2_eps0.0078125_L7.json: PPL=17.784 elapsed=1249.9s
+[start] opt-1.3b/wikitext2 epsilon=0.015625 L=7
+[done] results/old_scope_precision/opt-1.3b_wikitext2_eps0.015625_L7.json: PPL=17.7892 elapsed=1214.1s
+[start] opt-1.3b/wikitext2 epsilon=0.03125 L=7
+[done] results/old_scope_precision/opt-1.3b_wikitext2_eps0.03125_L7.json: PPL=17.936 elapsed=1211.2s
+[start] opt-1.3b/wikitext2 epsilon=0.0625 L=7
+[done] results/old_scope_precision/opt-1.3b_wikitext2_eps0.0625_L7.json: PPL=18.7128 elapsed=1202.9s
+[start] opt-1.3b/wikitext2 epsilon=0.015625 L=3
+[done] results/old_scope_precision/opt-1.3b_wikitext2_eps0.015625_L3.json: PPL=17.856 elapsed=1151.4s
+[resume] results/old_scope_precision/opt-1.3b_wikitext2_eps0.015625_L7.json
+[start] opt-1.3b/wikitext2 epsilon=0.015625 L=15
+[done] results/old_scope_precision/opt-1.3b_wikitext2_eps0.015625_L15.json: PPL=17.817 elapsed=1318.6s
+[start] opt-1.3b/wikitext2 epsilon=0.015625 L=31
+[done] results/old_scope_precision/opt-1.3b_wikitext2_eps0.015625_L31.json: PPL=17.8135 elapsed=2907.1s
+[start] opt-1.3b/lambada epsilon=0.0 L=7
+[done] results/old_scope_precision/opt-1.3b_lambada_eps0.0_L7.json: PPL=36.0039 elapsed=82.8s
+[start] opt-1.3b/lambada epsilon=0.00390625 L=7
+[done] results/old_scope_precision/opt-1.3b_lambada_eps0.00390625_L7.json: PPL=36.1816 elapsed=103.9s
+[start] opt-1.3b/lambada epsilon=0.0078125 L=7
+[done] results/old_scope_precision/opt-1.3b_lambada_eps0.0078125_L7.json: PPL=35.9447 elapsed=104.2s
+[start] opt-1.3b/lambada epsilon=0.015625 L=7
+[done] results/old_scope_precision/opt-1.3b_lambada_eps0.015625_L7.json: PPL=36.0149 elapsed=104.2s
+[start] opt-1.3b/lambada epsilon=0.03125 L=7
+[done] results/old_scope_precision/opt-1.3b_lambada_eps0.03125_L7.json: PPL=36.2184 elapsed=104.0s
+[start] opt-1.3b/lambada epsilon=0.0625 L=7
+[done] results/old_scope_precision/opt-1.3b_lambada_eps0.0625_L7.json: PPL=39.0816 elapsed=103.2s
+[start] opt-1.3b/lambada epsilon=0.015625 L=3
+[done] results/old_scope_precision/opt-1.3b_lambada_eps0.015625_L3.json: PPL=36.3686 elapsed=98.9s
+[resume] results/old_scope_precision/opt-1.3b_lambada_eps0.015625_L7.json
+[start] opt-1.3b/lambada epsilon=0.015625 L=15
+[done] results/old_scope_precision/opt-1.3b_lambada_eps0.015625_L15.json: PPL=35.9573 elapsed=113.0s
+[start] opt-1.3b/lambada epsilon=0.015625 L=31
+[done] results/old_scope_precision/opt-1.3b_lambada_eps0.015625_L31.json: PPL=35.9756 elapsed=247.5s
+Wrote results/old_scope_precision/old_scope_precision.csv (54 rows)

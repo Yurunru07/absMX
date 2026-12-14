@@ -1,0 +1,32 @@
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision_preparation/benchmark_admission_energy.py", line 317
+    pending = [length for length in lengths if not completed[name, *length]]
+                                                                   ^
+SyntaxError: invalid syntax
+Admission counters checked against existing EFDA for QK/PV and grouped-query attention.
+opt-125m load + weight exponents 3.75s, offsets [0, 70656, 141312, 211968]
+opt-125m 1024/128 4 sample(s): 50.17s, 0.43 GiB
+opt-125m 1024/512 4 sample(s): 77.53s, 0.55 GiB
+opt-125m 128/512 4 sample(s): 22.34s, 0.32 GiB
+opt-125m 128/1024 4 sample(s): 55.43s, 0.43 GiB
+opt-350m load + weight exponents 2.43s, offsets [0, 70656, 141312, 211968]
+opt-350m 1024/128 4 sample(s): 140.73s, 0.94 GiB
+opt-350m 1024/512 4 sample(s): 210.47s, 1.10 GiB
+opt-350m 128/512 4 sample(s): 58.81s, 0.80 GiB
+opt-350m 128/1024 4 sample(s): 146.16s, 0.94 GiB
+opt-1.3b load + weight exponents 5.52s, offsets [0, 70656, 141312, 211968]
+opt-1.3b 1024/128 4 sample(s): 383.54s, 3.24 GiB
+opt-1.3b 1024/512 4 sample(s): 558.05s, 3.56 GiB
+opt-1.3b 128/512 4 sample(s): 177.36s, 2.95 GiB
+opt-1.3b 128/1024 4 sample(s): 395.92s, 3.24 GiB
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 15.20it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 22.51it/s]
+qwen3-4b load + weight exponents 4.19s, offsets [0, 73728, 148992, 222720]
+qwen3-4b 1024/128 4 sample(s): 878.85s, 9.26 GiB
+qwen3-4b 1024/512 4 sample(s): 1265.47s, 9.59 GiB
+qwen3-4b 128/512 4 sample(s): 466.45s, 9.00 GiB
+qwen3-4b 128/1024 4 sample(s): 935.47s, 9.26 GiB
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 64.36it/s]
+qwen3-8b load + weight exponents 6.26s, offsets [0, 73728, 148992, 222720]
+qwen3-8b 1024/128 4 sample(s): 1392.74s, 18.38 GiB
+qwen3-8b 1024/512 4 sample(s): 1963.54s, 18.71 GiB
+qwen3-8b 128/512 4 sample(s): 763.55s, 16.52 GiB
+qwen3-8b 128/1024 4 sample(s): 1473.56s, 16.62 GiB

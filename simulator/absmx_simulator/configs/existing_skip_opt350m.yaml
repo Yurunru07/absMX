@@ -1,0 +1,29 @@
+meta:
+  name: opt350m_mx_controller_existing_skip
+  description: >-
+    Uses the locally measured OPT-350M FFN activation+weight exponent skip
+    fractions. Active blocks use the fixed two-cycle p=8,r=4 datapath. The
+    chip-shared MX controller runs once per 4x4-tile parallel wave, and rejected
+    payloads incur no transport, CIM, ADC, numeric-update, or adder energy.
+
+workload:
+  model: opt-350m
+  mode: both
+  scope: ffn
+  batch_size: 1
+  seq_len: 512
+  context_len: 512
+  generated_tokens: 1
+
+policy:
+  trace_csv: ../examples/opt350m_existing_skip_trace.csv
+
+calibration:
+  enabled: false
+
+energy:
+  mx_controller_fj_per_chip_wave: 350853.0
+  hybrid_adder_fj_per_tile_invocation: 2134.0
+
+accuracy:
+  policy_mode: default_precision

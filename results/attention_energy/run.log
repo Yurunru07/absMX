@@ -1,0 +1,75 @@
+[2026-12-13T00:46:42+08:00] Waiting for old-scope precision scan
+[2026-12-13T00:57:58+08:00] Starting five-model attention admission collection
+Admission counters checked against existing EFDA for QK/PV and grouped-query attention.
+opt-125m load + weight exponents 3.72s, offsets [0, 70656, 141312, 211968]
+opt-125m 1024/128 4 sample(s): 38.87s, 0.43 GiB
+opt-125m 1024/512 4 sample(s): 69.79s, 0.55 GiB
+opt-125m 128/512 4 sample(s): 25.69s, 0.32 GiB
+opt-125m 128/1024 4 sample(s): 68.53s, 0.43 GiB
+opt-350m load + weight exponents 2.68s, offsets [0, 70656, 141312, 211968]
+opt-350m 1024/128 4 sample(s): 150.56s, 0.94 GiB
+opt-350m 1024/512 4 sample(s): 266.11s, 1.10 GiB
+opt-350m 128/512 4 sample(s): 78.99s, 0.80 GiB
+opt-350m 128/1024 4 sample(s): 185.82s, 0.94 GiB
+opt-1.3b load + weight exponents 6.64s, offsets [0, 70656, 141312, 211968]
+opt-1.3b 1024/128 4 sample(s): 513.34s, 3.24 GiB
+opt-1.3b 1024/512 4 sample(s): 781.66s, 3.56 GiB
+opt-1.3b 128/512 4 sample(s): 252.70s, 2.95 GiB
+opt-1.3b 128/1024 4 sample(s): 545.34s, 3.24 GiB
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 30.06it/s]
+qwen3-4b load + weight exponents 4.66s, offsets [0, 73728, 148992, 222720]
+qwen3-4b 1024/128 4 sample(s): 1364.41s, 9.26 GiB
+qwen3-4b 1024/512 4 sample(s): 1962.55s, 9.59 GiB
+qwen3-4b 128/512 4 sample(s): 727.66s, 9.00 GiB
+qwen3-4b 128/1024 4 sample(s): 1598.85s, 9.26 GiB
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 60.52it/s]
+qwen3-8b load + weight exponents 6.81s, offsets [0, 73728, 148992, 222720]
+qwen3-8b 1024/128 4 sample(s): 2208.51s, 18.38 GiB
+qwen3-8b 1024/512 4 sample(s): 2276.60s, 18.71 GiB
+qwen3-8b 128/512 4 sample(s): 633.03s, 16.52 GiB
+qwen3-8b 128/1024 4 sample(s): 1229.31s, 16.62 GiB
+[2026-12-13T05:08:11+08:00] Converting attention admission counts to performance tables
+Traceback (most recent call last):
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/collect_attention_energy.py", line 90, in <module>
+    main()
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/collect_attention_energy.py", line 63, in main
+    energy_outputs(config, model, (prompt, output), schedule,
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_revision.py", line 150, in energy_outputs
+    results = {variant: energy_case(config, length, variant, schedule) for variant in variants}
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_revision.py", line 150, in <dictcomp>
+    results = {variant: energy_case(config, length, variant, schedule) for variant in variants}
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_revision.py", line 144, in energy_case
+    case["policy"].update(trace_csv=None, overrides=admission_overrides(schedule) if use_trace else {})
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/simulator/absmx_simulator/sensitivity.py", line 296, in admission_overrides
+    fraction = counts["rejected"] / counts["blocks"]
+KeyError: 'blocks'
+Traceback (most recent call last):
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/collect_attention_energy.py", line 93, in <module>
+    main()
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/collect_attention_energy.py", line 66, in main
+    energy_outputs(config, model, (prompt, output), schedule,
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_revision.py", line 150, in energy_outputs
+    results = {variant: energy_case(config, length, variant, schedule) for variant in variants}
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_revision.py", line 150, in <dictcomp>
+    results = {variant: energy_case(config, length, variant, schedule) for variant in variants}
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/scripts/current/run_revision.py", line 145, in energy_case
+    return run_analytic(case)["summary"], source
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/simulator/absmx_simulator/hardware.py", line 144, in run_analytic
+    workloads = build_workloads(config)
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/simulator/absmx_simulator/workloads.py", line 93, in build
+    result.extend(build_cim_attention(opt, "prefill", work))
+  File "/data/coding/absMX_A100_IEEE_IoTJ_revision/simulator/absmx_simulator/attention.py", line 17, in build_cim_attention
+    kv_heads = model.num_kv_heads
+AttributeError: 'OPTConfig' object has no attribute 'num_kv_heads'. Did you mean: 'num_heads'?
+{
+  "rows": {
+    "04_energy_efficiency": 160,
+    "05_incremental": 160,
+    "06_energy_breakdown": 240
+  },
+  "outputs": {
+    "04_energy_efficiency": "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision/04_energy_efficiency.csv",
+    "05_incremental": "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision/05_incremental.csv",
+    "06_energy_breakdown": "/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision/06_energy_breakdown.csv"
+  }
+}

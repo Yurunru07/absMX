@@ -1,0 +1,25 @@
+meta:
+  name: opt350m_mx_controller_existing_skip_paper_workload
+  description: >-
+    Admission-only MX-controller evaluation using the existing OPT-350M FC1/FC2
+    skip trace and the paper Figure 18 workload: prefill 1024 tokens and decode
+    128 generated tokens.
+
+workload:
+  model: opt-350m
+  mode: both
+  scope: ffn
+  batch_size: 1
+  seq_len: 1024
+  context_len: 1024
+  generated_tokens: 128
+
+policy:
+  trace_csv: ../examples/opt350m_existing_skip_trace.csv
+
+calibration:
+  enabled: false
+
+energy:
+  mx_controller_fj_per_chip_wave: 350853.0
+  hybrid_adder_fj_per_tile_invocation: 2134.0

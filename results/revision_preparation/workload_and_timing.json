@@ -1,0 +1,14 @@
+{
+  "config": "configs/review_candidates/revision_formal.yaml",
+  "numeric_sweep_points_per_model_length": 10,
+  "sweep_decode_steps_excluding_floating_point_reference": 434400,
+  "sweep_decode_steps_floating_point_reference": 43440,
+  "hellaswag_variant_items": 100420,
+  "hellaswag_option_scores": 401680,
+  "opt125m_original_128_512_combined_seconds": 617.9626516615972,
+  "opt125m_original_hellaswag_single_item_both_variants_seconds": 22.849872757680714,
+  "opt125m_original_hellaswag_linear_extrapolation_hours": 63.73845062017492,
+  "estimate": "Order of magnitude only: weeks or longer on one RTX 8000. Larger-model throughput and the optimized path are not yet established. HellaSwag estimate uses a single item from the original path.",
+  "timing_log": "results/revision_preparation/timing/optimized.log",
+  "formal_queue_log": "results/revision_preparation/formal_queue.log"
+}

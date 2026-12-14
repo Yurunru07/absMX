@@ -1,0 +1,18 @@
+[2026-12-13T11:46:29+08:00] Monitoring 29691; 54 unique scan points expected
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 39/54 checkpoints, 43/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 40/54 checkpoints, 45/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 41/54 checkpoints, 46/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 42/54 checkpoints, 47/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 43/54 checkpoints, 48/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 44/54 checkpoints, 49/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 45/54 checkpoints, 50/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 46/54 checkpoints, 51/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 47/54 checkpoints, 52/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 48/54 checkpoints, 53/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 49/54 checkpoints, 55/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 50/54 checkpoints, 56/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 51/54 checkpoints, 57/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 52/54 checkpoints, 58/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 53/54 checkpoints, 59/60 scan rows
+Wrote /data/coding/absMX_A100_IEEE_IoTJ_revision/results/old_scope_precision/old_scope_precision.csv: 54/54 checkpoints, 60/60 scan rows
+[2026-12-13T14:28:35+08:00] All precision scans passed final verification

@@ -1,0 +1,6 @@
+﻿model,context_length,bf16_wikitext2_ppl,bf16_lambada_ppl,ideal_mxint8_wikitext2_ppl,ideal_mxint8_lambada_ppl,efda_only_wikitext2_ppl,efda_only_lambada_ppl,sc_only_wikitext2_ppl,sc_only_lambada_ppl,macro_only_wikitext2_ppl,macro_only_lambada_ppl,all_errors_wikitext2_ppl,all_errors_lambada_ppl,wikitext2_all_errors_delta_percent_vs_bf16_reported,lambada_all_errors_delta_percent_vs_bf16_reported
+opt-125m,1024,33.38,24.37,33.32,24.32,33.21,24.36,33.31,24.44,34.84,25.74,35.38,25.16,5.99,3.27
+opt-350m,1024,26.78,21.38,26.81,21.36,26.76,21.63,26.83,21.61,27.25,22.82,27.28,23.41,1.87,9.51
+opt-1.3b,1024,17.57,17.95,17.56,18.07,17.53,18.14,17.57,18.02,17.72,17.96,17.72,18.10,0.86,0.83
+qwen3-4b,1024,15.79,40.75,15.76,40.69,15.77,42.15,15.81,43.06,16.83,43.66,16.87,43.82,6.84,7.53
+qwen3-8b,1024,11.15,30.02,11.16,29.76,11.11,29.98,11.19,30.22,12.03,33.09,12.06,33.01,8.16,9.96

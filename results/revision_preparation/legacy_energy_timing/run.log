@@ -1,0 +1,26 @@
+[ok] opt-125m/absMX: prefill 20.7979 | decode 1.5287 TOPS/W
+[ok] opt-125m/a-MX: prefill 9.9354 | decode 1.3372 TOPS/W
+[ok] opt-125m/b-MX: prefill 4.8878 | decode 1.1740 TOPS/W
+[ok] opt-125m/Cambricon-CIM: prefill 14.5815 | decode 1.3971 TOPS/W
+[ok] opt-350m/absMX: prefill 20.9141 | decode 1.5391 TOPS/W
+[ok] opt-350m/a-MX: prefill 9.9618 | decode 1.3452 TOPS/W
+[ok] opt-350m/b-MX: prefill 4.8942 | decode 1.1802 TOPS/W
+[ok] opt-350m/Cambricon-CIM: prefill 14.6386 | decode 1.4058 TOPS/W
+[ok] opt-1.3b/absMX: prefill 20.9141 | decode 1.5391 TOPS/W
+[ok] opt-1.3b/a-MX: prefill 9.9618 | decode 1.3452 TOPS/W
+[ok] opt-1.3b/b-MX: prefill 4.8942 | decode 1.1802 TOPS/W
+[ok] opt-1.3b/Cambricon-CIM: prefill 14.6386 | decode 1.4058 TOPS/W
+[ok] qwen3-4b/absMX: prefill 20.5142 | decode 1.4973 TOPS/W
+[ok] qwen3-4b/a-MX: prefill 9.9379 | decode 1.3380 TOPS/W
+[ok] qwen3-4b/b-MX: prefill 4.8884 | decode 1.1746 TOPS/W
+[ok] qwen3-4b/Cambricon-CIM: prefill 14.5869 | decode 1.3980 TOPS/W
+[ok] qwen3-8b/absMX: prefill 20.6161 | decode 1.5061 TOPS/W
+[ok] qwen3-8b/a-MX: prefill 9.9618 | decode 1.3452 TOPS/W
+[ok] qwen3-8b/b-MX: prefill 4.8942 | decode 1.1802 TOPS/W
+[ok] qwen3-8b/Cambricon-CIM: prefill 14.6386 | decode 1.4058 TOPS/W
+wrote results/revision_preparation/legacy_energy_timing/energy_matrix.csv
+wrote results/revision_preparation/legacy_energy_timing/energy_matrix_relative.csv
+
+real	0m0.773s
+user	0m0.749s
+sys	0m0.022s

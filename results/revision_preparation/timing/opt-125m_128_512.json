@@ -1,0 +1,129 @@
+{
+  "model": "opt-125m",
+  "gpu": "Quadro RTX 8000",
+  "prompt_tokens": 128,
+  "output_tokens": 512,
+  "samples": 1,
+  "dtype": "bfloat16",
+  "epsilon": 0.015625,
+  "sc_stream_length": 7,
+  "vector_chunk": 8,
+  "offsets": [
+    0
+  ],
+  "seed": 7,
+  "attention_hardware_errors": false,
+  "quality": {
+    "prefill": {
+      "prediction_tokens": 1,
+      "mean_nll": 0.46583569049835205,
+      "perplexity": 1.593345176087213
+    },
+    "decode": {
+      "prediction_tokens": 511,
+      "mean_nll": 3.2574217303808624,
+      "perplexity": 25.982460919762122
+    },
+    "continuation": {
+      "prediction_tokens": 512,
+      "mean_nll": 3.251969413896717,
+      "perplexity": 25.841181818968067
+    },
+    "elapsed_s": 617.9626516615972
+  },
+  "peak_allocated_bytes": 1015170048,
+  "peak_reserved_bytes": 1098907648,
+  "total_elapsed_s": 622.1915699597448,
+  "scheduler": {
+    "prefill": {
+      "blocks": 348023040,
+      "rejected": 29358507,
+      "skip_fraction": 0.08435794078461012,
+      "max_budget_used": 0.015625,
+      "budget_respected": true,
+      "by_kind": {
+        "q_projection": {
+          "blocks": 28311552,
+          "rejected": 124922
+        },
+        "k_projection": {
+          "blocks": 28311552,
+          "rejected": 145932
+        },
+        "v_projection": {
+          "blocks": 28311552,
+          "rejected": 51182
+        },
+        "qk": {
+          "blocks": 3538944,
+          "rejected": 0
+        },
+        "pv": {
+          "blocks": 3538944,
+          "rejected": 1183991
+        },
+        "output_projection": {
+          "blocks": 28311552,
+          "rejected": 126757
+        },
+        "fc1": {
+          "blocks": 113246208,
+          "rejected": 120686
+        },
+        "fc2": {
+          "blocks": 113246208,
+          "rejected": 27605037
+        },
+        "lm_head": {
+          "blocks": 1206528,
+          "rejected": 0
+        }
+      }
+    },
+    "decode": {
+      "blocks": 2088146688,
+      "rejected": 142645258,
+      "skip_fraction": 0.06831189533749843,
+      "max_budget_used": 0.015625,
+      "budget_respected": true,
+      "by_kind": {
+        "q_projection": {
+          "blocks": 113025024,
+          "rejected": 325910
+        },
+        "k_projection": {
+          "blocks": 113025024,
+          "rejected": 416099
+        },
+        "v_projection": {
+          "blocks": 113025024,
+          "rejected": 49804
+        },
+        "qk": {
+          "blocks": 56512512,
+          "rejected": 0
+        },
+        "pv": {
+          "blocks": 58798080,
+          "rejected": 26183692
+        },
+        "output_projection": {
+          "blocks": 113025024,
+          "rejected": 472828
+        },
+        "fc1": {
+          "blocks": 452100096,
+          "rejected": 230195
+        },
+        "fc2": {
+          "blocks": 452100096,
+          "rejected": 114935671
+        },
+        "lm_head": {
+          "blocks": 616535808,
+          "rejected": 31059
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+Start qwen3-8b 1024/512, epsilon=2^-6, L=7
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 56.45it/s]
+qwen3-8b 1/512 forwards, 1367.6 s, 33.11 GiB peak allocated
+qwen3-8b 8/512 forwards, 1427.8 s, 33.11 GiB peak allocated
+qwen3-8b 32/512 forwards, 1634.2 s, 33.11 GiB peak allocated
+qwen3-8b 64/512 forwards, 1903.4 s, 33.11 GiB peak allocated
+qwen3-8b 128/512 forwards, 2453.4 s, 33.11 GiB peak allocated
+qwen3-8b 256/512 forwards, 3533.1 s, 33.11 GiB peak allocated
+qwen3-8b 384/512 forwards, 4757.0 s, 33.11 GiB peak allocated
+qwen3-8b 512/512 forwards, 6086.0 s, 33.11 GiB peak allocated
+Finished qwen3-8b: results/revision_preparation/timing_optimized/qwen3-8b_1024_512.json, score time=6086.5 s
+Start opt-125m 128/512, epsilon=2^-6, L=7
+opt-125m 1/512 forwards, 10.3 s, 0.95 GiB peak allocated
+opt-125m 8/512 forwards, 15.6 s, 0.95 GiB peak allocated
+opt-125m 32/512 forwards, 34.1 s, 0.95 GiB peak allocated
+opt-125m 64/512 forwards, 59.1 s, 0.95 GiB peak allocated
+opt-125m 128/512 forwards, 107.4 s, 0.95 GiB peak allocated
+opt-125m 256/512 forwards, 205.7 s, 0.95 GiB peak allocated
+opt-125m 384/512 forwards, 302.2 s, 0.95 GiB peak allocated
+opt-125m 512/512 forwards, 403.5 s, 0.95 GiB peak allocated
+Finished opt-125m: results/revision_preparation/timing_optimized/opt-125m_128_512.json, score time=403.5 s
+Start opt-350m 128/512, epsilon=2^-6, L=7
+opt-350m 1/512 forwards, 25.2 s, 1.39 GiB peak allocated
+opt-350m 8/512 forwards, 38.2 s, 1.39 GiB peak allocated
+opt-350m 32/512 forwards, 83.2 s, 1.39 GiB peak allocated
+opt-350m 64/512 forwards, 143.4 s, 1.39 GiB peak allocated
+opt-350m 128/512 forwards, 265.0 s, 1.39 GiB peak allocated
+opt-350m 256/512 forwards, 517.4 s, 1.39 GiB peak allocated
+opt-350m 384/512 forwards, 761.6 s, 1.39 GiB peak allocated
+opt-350m 512/512 forwards, 1002.0 s, 1.39 GiB peak allocated
+Finished opt-350m: results/revision_preparation/timing_optimized/opt-350m_128_512.json, score time=1002.0 s

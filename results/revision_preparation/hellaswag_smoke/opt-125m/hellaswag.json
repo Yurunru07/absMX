@@ -1,0 +1,35 @@
+{
+  "backend": "all_model_matmuls_downstream",
+  "model": "opt-125m",
+  "model_dir_name": "opt-125m",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "seed": 7,
+  "max_length": 1024,
+  "scoring": "zero-shot log likelihood, HellaSwag acc_norm by continuation character length",
+  "tasks": [
+    "hellaswag"
+  ],
+  "baseline": {
+    "hellaswag": {
+      "items": 1,
+      "accuracy": 0.0,
+      "accuracy_length_normalized": 1.0,
+      "elapsed_s": 9.232655609957874
+    }
+  },
+  "scheduled_mxint8": {
+    "hellaswag": {
+      "items": 1,
+      "accuracy": 0.0,
+      "accuracy_length_normalized": 1.0,
+      "elapsed_s": 13.61721714772284
+    }
+  },
+  "baseline_kind": "ideal_mxint8",
+  "scheduled_kind": "absmx",
+  "epsilon": 0.015625,
+  "sc_stream_length": 7,
+  "attention_hardware_errors": false,
+  "dataset_sha256": "b7334c0e3499e4e3ca44f74872812e55b67248b892a4cce43c4b00fefedbf75b"
+}

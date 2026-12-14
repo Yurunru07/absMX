@@ -1,0 +1,30 @@
+Formal revision starting at 2026-12-12T23:51:09+08:00
+b940010e0c9e17ed391bd7f79c8955a2c2f94ef4f6db871e507313789975bbd8  /data/coding/absMX_A100_IEEE_IoTJ_revision/configs/review_candidates/revision_formal.yaml
+aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc  traces/wikitext2_test.txt
+c7869eaed72f3f85d2e6828675f4d0290e22ae6afe7b76772d83cf19c0c57ad2  traces/wikitext2_uniform_8x1024_texts.json
+5b46f6a69aabd47b7b6239e1da846a43624315b069339ce3ab248951d3b386de  /data/absmx_inputs/lambada_original_test.jsonl
+b7334c0e3499e4e3ca44f74872812e55b67248b892a4cce43c4b00fefedbf75b  /data/absmx_inputs/hellaswag_val.jsonl
+
+[2026-12-12T23:51:10+08:00] preflight
+opt-125m: 4 length pairs, 4 samples, 10 distinct numeric cases per pair, 8688 decode steps per sweep point; device=cuda, dtype=torch.bfloat16, GPU={'name': 'Quadro RTX 8000', 'total_bytes': 47559868416, 'cuda': '12.6'}
+opt-350m: 4 length pairs, 4 samples, 10 distinct numeric cases per pair, 8688 decode steps per sweep point; device=cuda, dtype=torch.bfloat16, GPU={'name': 'Quadro RTX 8000', 'total_bytes': 47559868416, 'cuda': '12.6'}
+opt-1.3b: 4 length pairs, 4 samples, 10 distinct numeric cases per pair, 8688 decode steps per sweep point; device=cuda, dtype=torch.bfloat16, GPU={'name': 'Quadro RTX 8000', 'total_bytes': 47559868416, 'cuda': '12.6'}
+qwen3-4b: 4 length pairs, 4 samples, 10 distinct numeric cases per pair, 8688 decode steps per sweep point; device=cuda, dtype=torch.bfloat16, GPU={'name': 'Quadro RTX 8000', 'total_bytes': 47559868416, 'cuda': '12.6'}
+qwen3-8b: 4 length pairs, 4 samples, 10 distinct numeric cases per pair, 8688 decode steps per sweep point; device=cuda, dtype=torch.bfloat16, GPU={'name': 'Quadro RTX 8000', 'total_bytes': 47559868416, 'cuda': '12.6'}
+
+[2026-12-12T23:51:23+08:00] table-ii
+[done] opt-125m/wikitext2/bf16: PPL=33.3556
+[done] opt-125m/wikitext2/ideal_mxint8: PPL=33.3991
+[done] opt-125m/wikitext2/efda_only: PPL=33.5308
+[done] opt-125m/wikitext2/sc_only: PPL=33.5905
+[done] opt-125m/wikitext2/macro_only: PPL=44.2208
+[done] opt-125m/wikitext2/all_errors: PPL=46.0888
+[done] opt-125m/lambada/bf16: PPL=58.6875
+[done] opt-125m/lambada/ideal_mxint8: PPL=58.9706
+[done] opt-125m/lambada/efda_only: PPL=58.9457
+[done] opt-125m/lambada/sc_only: PPL=59.5079
+[done] opt-125m/lambada/macro_only: PPL=78.3244
+[done] opt-125m/lambada/all_errors: PPL=81.5005
+/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision/07_table_ii.csv
+/data/coding/absMX_A100_IEEE_IoTJ_revision/results/revision/07_table_ii_wide.csv
+[done] opt-350m/wikitext2/bf16: PPL=26.7989

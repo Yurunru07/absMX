@@ -1,0 +1,4 @@
+PyYAML>=6.0
+torch>=2.0
+transformers>=4.30
+

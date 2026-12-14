@@ -1,0 +1,11 @@
+Start opt-125m 128/512 combined epsilon=2^-6 L=7
+opt-125m 1/512 forward calls, 16.3 s, 0.95 GiB peak allocated
+opt-125m 8/512 forward calls, 24.3 s, 0.95 GiB peak allocated
+opt-125m 32/512 forward calls, 51.6 s, 0.95 GiB peak allocated
+opt-125m 64/512 forward calls, 88.2 s, 0.95 GiB peak allocated
+opt-125m 128/512 forward calls, 162.3 s, 0.95 GiB peak allocated
+opt-125m 256/512 forward calls, 323.4 s, 0.95 GiB peak allocated
+opt-125m 384/512 forward calls, 470.5 s, 0.95 GiB peak allocated
+opt-125m 512/512 forward calls, 617.9 s, 0.95 GiB peak allocated
+Finished opt-125m: results/revision_preparation/timing/opt-125m_128_512.json, score time=618.0 s
+Start opt-350m 128/512 combined epsilon=2^-6 L=7

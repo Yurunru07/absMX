@@ -1,0 +1,4 @@
+ffn_only {'prediction_tokens': 2, 'mean_nll': 1.9606136083602905, 'perplexity': 7.103684608372} elapsed_s 0.715 skip {'prefill': 0.12392757557056568, 'decode': 0.12704185203269677}
+full {'prediction_tokens': 2, 'mean_nll': 2.400378942489624, 'perplexity': 11.027354322092618} elapsed_s 1.823 skip {'prefill': 0.08587869566390584, 'decode': 0.05640555665732914}
+full_without_lm_head {'prediction_tokens': 2, 'mean_nll': 2.55163836479187, 'perplexity': 12.82810368864227} elapsed_s 1.794 skip {'prefill': 0.09073736142622203, 'decode': 0.08506250525128131}
+ffn_plus_lm_head {'prediction_tokens': 2, 'mean_nll': 2.1932769417762756, 'perplexity': 8.964541314991918} elapsed_s 0.484 skip {'prefill': 0.11681144963672116, 'decode': 0.07303528225806452}

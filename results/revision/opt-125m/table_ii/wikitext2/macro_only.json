@@ -1,0 +1,106 @@
+{
+  "model": "opt-125m",
+  "dataset": "wikitext2",
+  "samples": 8,
+  "context_length": 1024,
+  "sequence_lengths": [
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024
+  ],
+  "prediction_tokens": 8184,
+  "scoring": "full-sequence next-token PPL",
+  "dtype": "bfloat16",
+  "seed": 7,
+  "attention_hardware_errors": false,
+  "device": "cuda",
+  "gpu": "Quadro RTX 8000",
+  "torch": "2.7.1+cu126",
+  "transformers": "4.51.3",
+  "dataset_sha256": "c7869eaed72f3f85d2e6828675f4d0290e22ae6afe7b76772d83cf19c0c57ad2",
+  "model_config_sha256": "54162c9cd0377110df1859dfabebb106fc0988c8aadb88207ce1ee0d34985df6",
+  "tokens_sha256": "67617d67ee9e2da5f0a3f176b16be9f49cc8534c6a8278177093b723ee341756",
+  "configuration_sha256": "5afef2cbfe896a9588e5337f31ea5900381911debd59bbe69930e1347c298561",
+  "source_sha256": {
+    "__init__.py": "c63b74331fe8a98e8cab15639d3d60b94323e77c1fa34b2b1e47ea895edc692f",
+    "accuracy.py": "3782e3189205c77e2ceb8ea8004c79a3e3dc16bf45a9822989c182c1c222a6af",
+    "attention.py": "02d6e2b49cb450f375e91cc83821f4b15e1c1af7d9eaf12b26d53ede2dce2a55",
+    "cim_attention_numeric.py": "c9775e407e557b9dedcfe12c38c87bab1f73ebd6bfb3b6c0e8852b1b3e7ba3d2",
+    "cli.py": "fbfbb6c2702b28a35b2362aba99c462c344593bafc9132fe2a92a2df72f5bc2e",
+    "cnn_accuracy.py": "20077c5ec3297439560b76c8906e52d7bb91b9d3b7f9f53519f045bd2b413b03",
+    "config.py": "ab9fea1d7593c80a65ab6ecedefbf9837f6fb3f7b0d2f0c260545d5d584d92d7",
+    "datapaths.py": "4ad3f894e6198881b3a31d38661635c35b56d5c60f7020ce0e75403d41c6a802",
+    "downstream.py": "7bdc9c71b50ab14e7546f8d04960b46bccdfc778634b2f164f067fa01389a624",
+    "error_ablation.py": "50a4506b32ea6c50ecf226f0bce595483e10d29ee24503e71f4cd33a548a8afc",
+    "hardware.py": "384517020688af64fa00173e0f6708faf6afe7225ce8206bb0b5809191d2ea6c",
+    "numeric.py": "4ea60e3db27e07c2366c8653de95d807d5e4e3b22e1b7448bb197b6f09698e06",
+    "reporting.py": "ce77268f7458026d8968c184618b27a7fd9299e5df9c63c41787a424e4e72b49",
+    "scheduler.py": "e4165e0a86f0ac765c07f87f2ee0ec09a77fd8d4cb9bb8632cf184859df0ea01",
+    "sensitivity.py": "fb0871e0972ea34e05b3966b9d88635a13aa2e7849a2bc72d7bc8badc78807e8",
+    "workloads.py": "3318b7023cd9b739e8527bf32f315c71b6cab66fd8193cd05829755f9830381e"
+  },
+  "weights": [
+    [
+      "pytorch_model.bin",
+      250540281,
+      1797079280575612803
+    ]
+  ],
+  "ppl": 44.22080557084322,
+  "mean_nll": 3.789195392604914,
+  "elapsed_s": 305.2421478079632,
+  "variant": "macro_only",
+  "scheduler": {
+    "prefill": {
+      "blocks": 34158313728,
+      "rejected": 0,
+      "skip_fraction": 0.0,
+      "max_budget_used": 0.0,
+      "budget_respected": true,
+      "by_kind": {
+        "q_projection": {
+          "blocks": 1810169856,
+          "rejected": 0
+        },
+        "k_projection": {
+          "blocks": 1810169856,
+          "rejected": 0
+        },
+        "v_projection": {
+          "blocks": 1810169856,
+          "rejected": 0
+        },
+        "qk": {
+          "blocks": 1280952576,
+          "rejected": 0
+        },
+        "pv": {
+          "blocks": 1281097728,
+          "rejected": 0
+        },
+        "output_projection": {
+          "blocks": 1810169856,
+          "rejected": 0
+        },
+        "fc1": {
+          "blocks": 7240679424,
+          "rejected": 0
+        },
+        "fc2": {
+          "blocks": 7240679424,
+          "rejected": 0
+        },
+        "lm_head": {
+          "blocks": 9874225152,
+          "rejected": 0
+        }
+      }
+    }
+  },
+  "cuda_peak_allocated_bytes": 561665024
+}

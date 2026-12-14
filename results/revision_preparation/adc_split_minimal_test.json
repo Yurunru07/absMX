@@ -1,0 +1,20 @@
+{
+  "model": "opt-125m",
+  "scope": "ffn",
+  "device": "cpu",
+  "input_tokens": 10,
+  "prediction_tokens": 7,
+  "samples": 1,
+  "epsilon": 0.015625,
+  "stream_length": 3,
+  "baseline_bf16_ppl": 355.16989905851375,
+  "merged_low_bits": {
+    "ppl": 380.77050555137646,
+    "relative_delta_percent": 7.207988785289787
+  },
+  "adc_high3_low3": {
+    "ppl": 36249.44811416065,
+    "relative_delta_percent": 10106.22755764238
+  },
+  "interpretation": "The ADC-domain split path is a minimal experimental implementation and requires scale reconstruction calibration before its PPL can be interpreted as a hardware result."
+}

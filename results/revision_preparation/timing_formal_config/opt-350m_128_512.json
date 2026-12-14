@@ -1,0 +1,296 @@
+{
+  "model": "opt-350m",
+  "gpu": "Quadro RTX 8000",
+  "prompt_tokens": 128,
+  "output_tokens": 512,
+  "samples": 1,
+  "dtype": "bfloat16",
+  "epsilon": 0.015625,
+  "sc_stream_length": 7,
+  "vector_chunk": 8,
+  "offsets": [
+    0
+  ],
+  "seed": 7,
+  "attention_hardware_errors": false,
+  "protocol": {
+    "config_sha256": "5adc5bb1f5b2be6ce413f8560d9c7724731787c79333aeb11dbbd7ed0eef89c4",
+    "text_sha256": "aca2f46735043bcfd0a44eca981d04627b9cdf74c4c9a04bf0856d04066f58fc",
+    "source_sha256": {
+      "__init__.py": "c63b74331fe8a98e8cab15639d3d60b94323e77c1fa34b2b1e47ea895edc692f",
+      "accuracy.py": "3782e3189205c77e2ceb8ea8004c79a3e3dc16bf45a9822989c182c1c222a6af",
+      "attention.py": "02d6e2b49cb450f375e91cc83821f4b15e1c1af7d9eaf12b26d53ede2dce2a55",
+      "cim_attention_numeric.py": "c9775e407e557b9dedcfe12c38c87bab1f73ebd6bfb3b6c0e8852b1b3e7ba3d2",
+      "cli.py": "fbfbb6c2702b28a35b2362aba99c462c344593bafc9132fe2a92a2df72f5bc2e",
+      "cnn_accuracy.py": "20077c5ec3297439560b76c8906e52d7bb91b9d3b7f9f53519f045bd2b413b03",
+      "config.py": "ab9fea1d7593c80a65ab6ecedefbf9837f6fb3f7b0d2f0c260545d5d584d92d7",
+      "datapaths.py": "4ad3f894e6198881b3a31d38661635c35b56d5c60f7020ce0e75403d41c6a802",
+      "downstream.py": "7bdc9c71b50ab14e7546f8d04960b46bccdfc778634b2f164f067fa01389a624",
+      "error_ablation.py": "50a4506b32ea6c50ecf226f0bce595483e10d29ee24503e71f4cd33a548a8afc",
+      "hardware.py": "384517020688af64fa00173e0f6708faf6afe7225ce8206bb0b5809191d2ea6c",
+      "numeric.py": "4ea60e3db27e07c2366c8653de95d807d5e4e3b22e1b7448bb197b6f09698e06",
+      "reporting.py": "ce77268f7458026d8968c184618b27a7fd9299e5df9c63c41787a424e4e72b49",
+      "scheduler.py": "e4165e0a86f0ac765c07f87f2ee0ec09a77fd8d4cb9bb8632cf184859df0ea01",
+      "sensitivity.py": "fb0871e0972ea34e05b3966b9d88635a13aa2e7849a2bc72d7bc8badc78807e8",
+      "workloads.py": "3318b7023cd9b739e8527bf32f315c71b6cab66fd8193cd05829755f9830381e"
+    },
+    "gpu": "Quadro RTX 8000",
+    "torch": "2.7.1+cu126",
+    "model_root": "/data/models"
+  },
+  "quality": {
+    "prefill": {
+      "prediction_tokens": 1,
+      "mean_nll": 0.5890645384788513,
+      "perplexity": 1.8023016427291239
+    },
+    "decode": {
+      "prediction_tokens": 511,
+      "mean_nll": 3.0754218384926997,
+      "perplexity": 21.659016591609117
+    },
+    "continuation": {
+      "prediction_tokens": 512,
+      "mean_nll": 3.07056567189111,
+      "perplexity": 21.554091771016164
+    },
+    "elapsed_s": 1002.0474730785936
+  },
+  "peak_allocated_bytes": 1494902272,
+  "peak_reserved_bytes": 1665138688,
+  "total_elapsed_s": 1004.6592255141586,
+  "scheduler": {
+    "prefill": {
+      "blocks": 1231832576,
+      "rejected": 52193481,
+      "skip_fraction": 0.04237059647300641,
+      "max_budget_used": 0.015625,
+      "budget_respected": true,
+      "by_kind": {
+        "project_in": {
+          "blocks": 2097152,
+          "rejected": 0
+        },
+        "q_projection": {
+          "blocks": 100663296,
+          "rejected": 90279
+        },
+        "k_projection": {
+          "blocks": 100663296,
+          "rejected": 102415
+        },
+        "v_projection": {
+          "blocks": 100663296,
+          "rejected": 104101
+        },
+        "qk": {
+          "blocks": 9437184,
+          "rejected": 0
+        },
+        "pv": {
+          "blocks": 9437184,
+          "rejected": 2438153
+        },
+        "output_projection": {
+          "blocks": 100663296,
+          "rejected": 12641
+        },
+        "fc1": {
+          "blocks": 402653184,
+          "rejected": 397151
+        },
+        "fc2": {
+          "blocks": 402653184,
+          "rejected": 49048741
+        },
+        "project_out": {
+          "blocks": 2097152,
+          "rejected": 0
+        },
+        "lm_head": {
+          "blocks": 804352,
+          "rejected": 0
+        }
+      }
+    },
+    "decode": {
+      "blocks": 5557664256,
+      "rejected": 297794326,
+      "skip_fraction": 0.05358264052717905,
+      "max_budget_used": 0.015625,
+      "budget_respected": true,
+      "by_kind": {
+        "project_in": {
+          "blocks": 8372224,
+          "rejected": 0
+        },
+        "q_projection": {
+          "blocks": 401866752,
+          "rejected": 121366
+        },
+        "k_projection": {
+          "blocks": 401866752,
+          "rejected": 147738
+        },
+        "v_projection": {
+          "blocks": 401866752,
+          "rejected": 152457
+        },
+        "qk": {
+          "blocks": 150700032,
+          "rejected": 0
+        },
+        "pv": {
+          "blocks": 156794880,
+          "rejected": 70919771
+        },
+        "output_projection": {
+          "blocks": 401866752,
+          "rejected": 118130
+        },
+        "fc1": {
+          "blocks": 1607467008,
+          "rejected": 551986
+        },
+        "fc2": {
+          "blocks": 1607467008,
+          "rejected": 225782617
+        },
+        "project_out": {
+          "blocks": 8372224,
+          "rejected": 0
+        },
+        "lm_head": {
+          "blocks": 411023872,
+          "rejected": 261
+        }
+      }
+    }
+  },
+  "analytic": {
+    "model": "opt-350m",
+    "mode": "both",
+    "scope": "model_matmuls",
+    "fixed_adc": {
+      "bits": 6,
+      "conversion_clocks": 10,
+      "adaptive": false
+    },
+    "useful_macs": 216870682624.0,
+    "useful_ops": 433741365248.0,
+    "tile_invocations": 57354496.0,
+    "macro_invocations": 458835968.0,
+    "active_macro_invocations": 435465548.2040031,
+    "skipped_macro_invocations": 23370419.79598973,
+    "mapped_macs": 234924015616.0,
+    "adc_conversions": 13934897542.5281,
+    "mx_controller_invocations": 3584784.0,
+    "baseline_chip_bits": 1501492639360.0,
+    "chip_sram_bits": 1425963021438.0,
+    "baseline_tile_bits": 1595502004224.0,
+    "tile_reg_bits": 1519972386302.0,
+    "hbm_bits": 1399128627966.0,
+    "adc_skip_refund_fj": 523497403430.18176,
+    "macro_energy_fj": 16659909598169.996,
+    "hybrid_adder_energy_fj": 116160434983.42105,
+    "tile_other_energy_fj": 116160434983.42105,
+    "mx_controller_energy_fj": 566431719840.0,
+    "chip_sram_energy_fj": 213894453215700.0,
+    "tile_reg_energy_fj": 0.0,
+    "numeric_weight_update_energy_fj": 13205736310304.773,
+    "numeric_input_update_energy_fj": 240639158627.71454,
+    "hbm_energy_fj": 0.0,
+    "total_energy_fj": 244683330437629.8,
+    "uncalibrated_core_energy_fj": 244116898717789.8,
+    "calibrated_core_energy_fj": 244116898717789.8,
+    "dynamic_energy_fj": 244683330437629.8,
+    "leakage_energy_fj": 0.0,
+    "total_energy_j": 0.24468333043762983,
+    "chip_leakage_power_w": 0.0,
+    "estimated_latency_s": 0.1438506412863049,
+    "average_power_w": 1.7009540468480662,
+    "effective_tops_per_w": 1.7726641388779092,
+    "effective_tops": 3.0152202407268223,
+    "chip_traffic_reduction_fraction": 0.05030302243385887,
+    "tile_traffic_reduction_fraction": 0.0473390931017571,
+    "mode_distribution_by_macro_invocation": [
+      {
+        "precision_bits": 0,
+        "digit_bits": 4,
+        "macro_invocations": 23370419.79598973,
+        "fraction": 0.050934149512859746
+      },
+      {
+        "precision_bits": 8,
+        "digit_bits": 4,
+        "macro_invocations": 435465548.2040031,
+        "fraction": 0.9490658504871247
+      }
+    ],
+    "phase_summaries": [
+      {
+        "phase": "prefill",
+        "useful_ops": 78440923136,
+        "energy_fj": 4376207554328.323,
+        "energy_j": 0.004376207554328324,
+        "total_energy_j": 0.004376207554328324,
+        "latency_s": 0.01429237746875,
+        "ffn_latency_s": 0.008857739953124999,
+        "ffn_energy_j": 0.0027274270335814164,
+        "cim_attention_macs": 13290700800,
+        "cim_attention_mapped_macs": 14898167808,
+        "cim_attention_latency_s": 0.005376053515624999,
+        "cim_attention_dynamic_energy_j": 0.0015969262811569068,
+        "effective_tops_per_w": 17.924406500879368,
+        "skip_fraction": 0.04409300891461093,
+        "macro_energy_fj": 2907579800533.333,
+        "hybrid_adder_energy_fj": 20333280476.208336,
+        "mx_controller_energy_fj": 98437859850.0,
+        "chip_sram_energy_fj": 1292521270800.0,
+        "tile_reg_energy_fj": 0.0,
+        "numeric_weight_update_energy_fj": 22681416752.8125,
+        "numeric_input_update_energy_fj": 34653925915.96875,
+        "hbm_energy_fj": 0.0,
+        "chip_sram_bits": 8616808472,
+        "tile_reg_bits": 25746998112,
+        "external_transfer_bits": 3682219928,
+        "leakage_energy_fj": 0.0,
+        "paper_anchor_tops_per_w": null
+      },
+      {
+        "phase": "decode",
+        "useful_ops": 355300442112,
+        "energy_fj": 240307122883301.5,
+        "energy_j": 0.24030712288330153,
+        "total_energy_j": 0.24030712288330153,
+        "latency_s": 0.12955826381755506,
+        "ffn_latency_s": 0.06798828137109375,
+        "ffn_energy_j": 0.13319715545588867,
+        "cim_attention_macs": 61083746304,
+        "cim_attention_mapped_macs": 77529612288,
+        "cim_attention_latency_s": 0.05216503050700239,
+        "cim_attention_dynamic_energy_j": 0.08742762847708506,
+        "effective_tops_per_w": 1.4785264699979026,
+        "skip_fraction": 0.05237317697592384,
+        "macro_energy_fj": 13752329797636.664,
+        "hybrid_adder_energy_fj": 95827154507.2127,
+        "mx_controller_energy_fj": 467993859990.0,
+        "chip_sram_energy_fj": 212601931944900.0,
+        "tile_reg_energy_fj": 0.0,
+        "numeric_weight_update_energy_fj": 13183054893551.965,
+        "numeric_input_update_energy_fj": 205985232711.74945,
+        "hbm_energy_fj": 0.0,
+        "chip_sram_bits": 1417346212966,
+        "tile_reg_bits": 1494225388190,
+        "external_transfer_bits": 1395446408038,
+        "leakage_energy_fj": 0.0,
+        "paper_anchor_tops_per_w": null
+      }
+    ],
+    "hardware_sc_stream_length": 7,
+    "adc_conversion_clocks": 10,
+    "sc_energy_source": "configured length-7 hardware parameters"
+  },
+  "timing_source": "results/revision_preparation/timing_optimized/opt-350m_128_512.json",
+  "formal_config_sha256": "b940010e0c9e17ed391bd7f79c8955a2c2f94ef4f6db871e507313789975bbd8"
+}
